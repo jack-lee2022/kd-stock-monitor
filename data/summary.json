@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-30T09:49:09.407388",
+  "timestamp": "2026-11-30T19:04:16.376055",
   "date": "2026-11-30",
   "macro": {
     "us10y": {
@@ -7,18 +7,18 @@
       "change": 0.088
     },
     "dxy": {
-      "value": 104.2,
-      "change": 0.19
+      "value": 104.3,
+      "change": 0.0
     },
     "fear_greed": {
-      "value": 23.81,
-      "change": -2.99,
+      "value": 23.45,
+      "change": -0.36,
       "label": "VIX Index",
-      "timestamp": "2026-11-30T09:49:04.614830"
+      "timestamp": "2026-11-30T19:04:13.190605"
     },
     "btc": {
-      "value": 59938.0,
-      "change_pct": 0
+      "value": 59574.0,
+      "change_pct": -0.64
     }
   },
   "stocks_processed": 125,
@@ -26,23 +26,37 @@
   "stocks_failed": 0,
   "new_alerts": 0,
   "overbought_count": 0,
-  "oversold_count": 5,
-  "normal_count": 120,
+  "oversold_count": 6,
+  "normal_count": 119,
   "overbought_stocks": [],
   "oversold_stocks": [
     {
+      "symbol": "00885.TW",
+      "name": "富邦越南",
+      "current_price": 17.2,
+      "change_pct": 0.35,
+      "extra_data": {
+        "regular_market_price": 17.2,
+        "pre_market_price": null,
+        "post_market_price": null,
+        "prev_close": 17.14
+      },
+      "kd_k": 19.55,
+      "kd_d": 24.42
+    },
+    {
       "symbol": "00909.TW",
       "name": "國泰數位支付服務",
-      "current_price": 30.5,
-      "change_pct": -0.85,
+      "current_price": 30.74,
+      "change_pct": -0.07,
       "extra_data": {
-        "regular_market_price": 30.5,
+        "regular_market_price": 30.74,
         "pre_market_price": null,
         "post_market_price": null,
         "prev_close": 30.76
       },
-      "kd_k": 26.1,
-      "kd_d": 18.67
+      "kd_k": 27.57,
+      "kd_d": 19.16
     },
     {
       "symbol": "AMDL",
@@ -51,8 +65,8 @@
       "change_pct": 8.79,
       "extra_data": {
         "regular_market_price": 30.58,
-        "pre_market_price": null,
-        "post_market_price": 30.4285,
+        "pre_market_price": 32.56,
+        "post_market_price": null,
         "prev_close": 28.11
       },
       "kd_k": 18.84,
@@ -65,8 +79,8 @@
       "change_pct": 2.11,
       "extra_data": {
         "regular_market_price": 49.29,
-        "pre_market_price": null,
-        "post_market_price": 49.53,
+        "pre_market_price": 49.5534,
+        "post_market_price": null,
         "prev_close": 48.27
       },
       "kd_k": 20.91,
@@ -79,8 +93,8 @@
       "change_pct": 15.96,
       "extra_data": {
         "regular_market_price": 85.36,
-        "pre_market_price": null,
-        "post_market_price": 85.4,
+        "pre_market_price": 92.51,
+        "post_market_price": null,
         "prev_close": 73.61
       },
       "kd_k": 20.06,
@@ -93,8 +107,8 @@
       "change_pct": 30.14,
       "extra_data": {
         "regular_market_price": 1.9,
-        "pre_market_price": null,
-        "post_market_price": 1.92,
+        "pre_market_price": 2.2302,
+        "post_market_price": null,
         "prev_close": 1.46
       },
       "kd_k": 17.5,
