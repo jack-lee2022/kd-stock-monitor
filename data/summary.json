@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-30T03:56:54.225602",
+  "timestamp": "2026-11-30T09:49:09.407388",
   "date": "2026-11-30",
   "macro": {
     "us10y": {
@@ -7,127 +7,42 @@
       "change": 0.088
     },
     "dxy": {
-      "value": 104.01,
-      "change": 0.0
+      "value": 104.2,
+      "change": 0.19
     },
     "fear_greed": {
       "value": 23.81,
       "change": -2.99,
       "label": "VIX Index",
-      "timestamp": "2026-11-30T03:56:51.802041"
+      "timestamp": "2026-11-30T09:49:04.614830"
     },
     "btc": {
-      "value": 60399.0,
-      "change_pct": 1.82
+      "value": 59938.0,
+      "change_pct": 0
     }
   },
   "stocks_processed": 125,
   "stocks_successful": 125,
   "stocks_failed": 0,
-  "new_alerts": 11,
-  "overbought_count": 1,
-  "oversold_count": 10,
-  "normal_count": 114,
-  "overbought_stocks": [
-    {
-      "symbol": "00652.TW",
-      "name": "富邦印度",
-      "current_price": 37.32,
-      "change_pct": -1.35,
-      "extra_data": {
-        "regular_market_price": 37.32,
-        "pre_market_price": null,
-        "post_market_price": null,
-        "prev_close": 37.83
-      },
-      "kd_k": 78.91,
-      "kd_d": 81.04
-    }
-  ],
+  "new_alerts": 0,
+  "overbought_count": 0,
+  "oversold_count": 5,
+  "normal_count": 120,
+  "overbought_stocks": [],
   "oversold_stocks": [
-    {
-      "symbol": "00635U.TW",
-      "name": "期元大S&P黃金",
-      "current_price": 37.4,
-      "change_pct": 1.49,
-      "extra_data": {
-        "regular_market_price": 37.4,
-        "pre_market_price": null,
-        "post_market_price": null,
-        "prev_close": 36.85
-      },
-      "kd_k": 23.18,
-      "kd_d": 18.34
-    },
-    {
-      "symbol": "00665L.TW",
-      "name": "富邦恒生國企正2",
-      "current_price": 7.82,
-      "change_pct": 2.49,
-      "extra_data": {
-        "regular_market_price": 7.82,
-        "pre_market_price": null,
-        "post_market_price": null,
-        "prev_close": 7.63
-      },
-      "kd_k": 22.46,
-      "kd_d": 16.96
-    },
-    {
-      "symbol": "00708L.TW",
-      "name": "期元大S&P黃金正2",
-      "current_price": 54.1,
-      "change_pct": 3.15,
-      "extra_data": {
-        "regular_market_price": 54.1,
-        "pre_market_price": null,
-        "post_market_price": null,
-        "prev_close": 52.45
-      },
-      "kd_k": 21.04,
-      "kd_d": 16.8
-    },
-    {
-      "symbol": "00753L.TW",
-      "name": "中信中國50正2",
-      "current_price": 7.16,
-      "change_pct": 4.37,
-      "extra_data": {
-        "regular_market_price": 7.16,
-        "pre_market_price": null,
-        "post_market_price": null,
-        "prev_close": 6.86
-      },
-      "kd_k": 25.5,
-      "kd_d": 17.3
-    },
-    {
-      "symbol": "00885.TW",
-      "name": "富邦越南",
-      "current_price": 17.14,
-      "change_pct": -0.7,
-      "extra_data": {
-        "regular_market_price": 17.14,
-        "pre_market_price": null,
-        "post_market_price": null,
-        "prev_close": 17.26
-      },
-      "kd_k": 19.04,
-      "kd_d": 26.86
-    },
     {
       "symbol": "00909.TW",
       "name": "國泰數位支付服務",
-      "current_price": 30.76,
-      "change_pct": 2.19,
+      "current_price": 30.5,
+      "change_pct": -0.85,
       "extra_data": {
-        "regular_market_price": 30.76,
+        "regular_market_price": 30.5,
         "pre_market_price": null,
         "post_market_price": null,
-        "prev_close": 30.1
+        "prev_close": 30.76
       },
-      "kd_k": 21.39,
-      "kd_d": 14.95
+      "kd_k": 26.1,
+      "kd_d": 18.67
     },
     {
       "symbol": "AMDL",
