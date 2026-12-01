@@ -1,104 +1,105 @@
 {
-  "timestamp": "2026-12-01T09:04:03.614010",
-  "date": "2026-12-01",
+  "timestamp": "2026-12-02T02:38:21.860437",
+  "date": "2026-12-02",
   "macro": {
     "us10y": {
-      "value": 4.923,
-      "change": -0.013
+      "value": 5.056,
+      "change": 0.133
     },
     "dxy": {
-      "value": 104.39,
-      "change": 0.0
+      "value": 104.67,
+      "change": 0.28
     },
     "fear_greed": {
-      "value": 21.96,
-      "change": -1.85,
+      "value": 19.54,
+      "change": -2.42,
       "label": "VIX Index",
-      "timestamp": "2026-12-01T09:03:57.989407"
+      "timestamp": "2026-12-02T02:38:16.989830"
     },
     "btc": {
-      "value": 59338.0,
-      "change_pct": 0
+      "value": 60592.0,
+      "change_pct": 1.77
     }
   },
   "stocks_processed": 125,
   "stocks_successful": 125,
   "stocks_failed": 0,
   "new_alerts": 5,
-  "overbought_count": 0,
-  "oversold_count": 5,
+  "overbought_count": 3,
+  "oversold_count": 2,
   "normal_count": 120,
-  "overbought_stocks": [],
+  "overbought_stocks": [
+    {
+      "symbol": "00652.TW",
+      "name": "富邦印度",
+      "current_price": 37.83,
+      "change_pct": 1.07,
+      "extra_data": {
+        "regular_market_price": 37.83,
+        "pre_market_price": null,
+        "post_market_price": null,
+        "prev_close": 37.43
+      },
+      "kd_k": 80.97,
+      "kd_d": 80.26
+    },
+    {
+      "symbol": "TSLA",
+      "name": "Tesla Inc.",
+      "current_price": 422.56,
+      "change_pct": 2.13,
+      "extra_data": {
+        "regular_market_price": 422.56,
+        "pre_market_price": null,
+        "post_market_price": null,
+        "prev_close": 413.73
+      },
+      "kd_k": 84.33,
+      "kd_d": 71.6
+    },
+    {
+      "symbol": "TSLL",
+      "name": "Direxion Daily TSLA Bull 2X Shares",
+      "current_price": 11.8242,
+      "change_pct": 4.55,
+      "extra_data": {
+        "regular_market_price": 11.8242,
+        "pre_market_price": null,
+        "post_market_price": null,
+        "prev_close": 11.31
+      },
+      "kd_k": 82.15,
+      "kd_d": 68.03
+    }
+  ],
   "oversold_stocks": [
     {
-      "symbol": "00885.TW",
-      "name": "富邦越南",
-      "current_price": 17.2,
-      "change_pct": 0.35,
+      "symbol": "MSFT",
+      "name": "Microsoft Corp.",
+      "current_price": 475.27,
+      "change_pct": -2.45,
       "extra_data": {
-        "regular_market_price": 17.2,
+        "regular_market_price": 475.27,
         "pre_market_price": null,
         "post_market_price": null,
-        "prev_close": 17.14
+        "prev_close": 487.2
       },
-      "kd_k": 19.55,
-      "kd_d": 24.42
+      "kd_k": 17.79,
+      "kd_d": 21.25
     },
     {
-      "symbol": "00909.TW",
-      "name": "國泰數位支付服務",
-      "current_price": 30.74,
-      "change_pct": -0.07,
+      "symbol": "MSFU",
+      "name": "Direxion Daily MSFT Bull 2X Shares",
+      "current_price": 32.7976,
+      "change_pct": -4.57,
       "extra_data": {
-        "regular_market_price": 30.74,
+        "regular_market_price": 32.7976,
         "pre_market_price": null,
         "post_market_price": null,
-        "prev_close": 30.76
+        "prev_close": 34.37
       },
-      "kd_k": 27.57,
-      "kd_d": 19.16
-    },
-    {
-      "symbol": "CRCL",
-      "name": "Circle Internet Group, Inc.",
-      "current_price": 48.35,
-      "change_pct": -1.91,
-      "extra_data": {
-        "regular_market_price": 48.35,
-        "pre_market_price": null,
-        "post_market_price": 49.11,
-        "prev_close": 49.29
-      },
-      "kd_k": 25.95,
-      "kd_d": 17.33
-    },
-    {
-      "symbol": "SNDK",
-      "name": "Sandisk Corporation",
-      "current_price": 89.83,
-      "change_pct": 5.24,
-      "extra_data": {
-        "regular_market_price": 89.83,
-        "pre_market_price": null,
-        "post_market_price": 89.47,
-        "prev_close": 85.36
-      },
-      "kd_k": 32.96,
-      "kd_d": 17.31
-    },
-    {
-      "symbol": "SNXX",
-      "name": "Tradr 2X Long Sndk Daily ETF",
-      "current_price": 2.12,
-      "change_pct": 11.58,
-      "extra_data": {
-        "regular_market_price": 2.12,
-        "pre_market_price": null,
-        "post_market_price": 2.1001,
-        "prev_close": 1.9
-      },
-      "kd_k": 27.1,
-      "kd_d": 16.84
+      "kd_k": 16.38,
+      "kd_d": 19.83
     }
   ],
   "errors": []
