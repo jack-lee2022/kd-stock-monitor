@@ -1,33 +1,33 @@
 {
-  "timestamp": "2026-11-30T19:04:16.376055",
-  "date": "2026-11-30",
+  "timestamp": "2026-12-01T09:04:03.614010",
+  "date": "2026-12-01",
   "macro": {
     "us10y": {
-      "value": 4.936,
-      "change": 0.088
+      "value": 4.923,
+      "change": -0.013
     },
     "dxy": {
-      "value": 104.3,
+      "value": 104.39,
       "change": 0.0
     },
     "fear_greed": {
-      "value": 23.45,
-      "change": -0.36,
+      "value": 21.96,
+      "change": -1.85,
       "label": "VIX Index",
-      "timestamp": "2026-11-30T19:04:13.190605"
+      "timestamp": "2026-12-01T09:03:57.989407"
     },
     "btc": {
-      "value": 59574.0,
-      "change_pct": -0.64
+      "value": 59338.0,
+      "change_pct": 0
     }
   },
   "stocks_processed": 125,
   "stocks_successful": 125,
   "stocks_failed": 0,
-  "new_alerts": 0,
+  "new_alerts": 5,
   "overbought_count": 0,
-  "oversold_count": 6,
-  "normal_count": 119,
+  "oversold_count": 5,
+  "normal_count": 120,
   "overbought_stocks": [],
   "oversold_stocks": [
     {
@@ -59,60 +59,46 @@
       "kd_d": 19.16
     },
     {
-      "symbol": "AMDL",
-      "name": "GraniteShares 2x Long AMD Daily ETF",
-      "current_price": 30.58,
-      "change_pct": 8.79,
-      "extra_data": {
-        "regular_market_price": 30.58,
-        "pre_market_price": 32.56,
-        "post_market_price": null,
-        "prev_close": 28.11
-      },
-      "kd_k": 18.84,
-      "kd_d": 23.31
-    },
-    {
       "symbol": "CRCL",
       "name": "Circle Internet Group, Inc.",
-      "current_price": 49.29,
-      "change_pct": 2.11,
+      "current_price": 48.35,
+      "change_pct": -1.91,
       "extra_data": {
-        "regular_market_price": 49.29,
-        "pre_market_price": 49.5534,
-        "post_market_price": null,
-        "prev_close": 48.27
+        "regular_market_price": 48.35,
+        "pre_market_price": null,
+        "post_market_price": 49.11,
+        "prev_close": 49.29
       },
-      "kd_k": 20.91,
-      "kd_d": 13.03
+      "kd_k": 25.95,
+      "kd_d": 17.33
     },
     {
       "symbol": "SNDK",
       "name": "Sandisk Corporation",
-      "current_price": 85.36,
-      "change_pct": 15.96,
+      "current_price": 89.83,
+      "change_pct": 5.24,
       "extra_data": {
-        "regular_market_price": 85.36,
-        "pre_market_price": 92.51,
-        "post_market_price": null,
-        "prev_close": 73.61
+        "regular_market_price": 89.83,
+        "pre_market_price": null,
+        "post_market_price": 89.47,
+        "prev_close": 85.36
       },
-      "kd_k": 20.06,
-      "kd_d": 9.49
+      "kd_k": 32.96,
+      "kd_d": 17.31
     },
     {
       "symbol": "SNXX",
       "name": "Tradr 2X Long Sndk Daily ETF",
-      "current_price": 1.9,
-      "change_pct": 30.14,
+      "current_price": 2.12,
+      "change_pct": 11.58,
       "extra_data": {
-        "regular_market_price": 1.9,
-        "pre_market_price": 2.2302,
-        "post_market_price": null,
-        "prev_close": 1.46
+        "regular_market_price": 2.12,
+        "pre_market_price": null,
+        "post_market_price": 2.1001,
+        "prev_close": 1.9
       },
-      "kd_k": 17.5,
-      "kd_d": 11.72
+      "kd_k": 27.1,
+      "kd_d": 16.84
     }
   ],
   "errors": []
