@@ -1,105 +1,161 @@
 {
-  "timestamp": "2026-12-02T02:38:21.860437",
+  "timestamp": "2026-12-02T23:26:34.582184",
   "date": "2026-12-02",
   "macro": {
     "us10y": {
-      "value": 5.056,
-      "change": 0.133
+      "value": 5.076,
+      "change": 0.022
     },
     "dxy": {
-      "value": 104.67,
-      "change": 0.28
+      "value": 104.74,
+      "change": 0.02
     },
     "fear_greed": {
-      "value": 19.54,
-      "change": -2.42,
+      "value": 19.01,
+      "change": -0.25,
       "label": "VIX Index",
-      "timestamp": "2026-12-02T02:38:16.989830"
+      "timestamp": "2026-12-02T23:26:31.003098"
     },
     "btc": {
-      "value": 60592.0,
-      "change_pct": 1.77
+      "value": 59412.0,
+      "change_pct": -0.35
     }
   },
   "stocks_processed": 125,
   "stocks_successful": 125,
   "stocks_failed": 0,
   "new_alerts": 5,
-  "overbought_count": 3,
+  "overbought_count": 7,
   "oversold_count": 2,
-  "normal_count": 120,
+  "normal_count": 116,
   "overbought_stocks": [
     {
-      "symbol": "00652.TW",
-      "name": "富邦印度",
-      "current_price": 37.83,
-      "change_pct": 1.07,
+      "symbol": "00637L.TW",
+      "name": "元大滜深300正2",
+      "current_price": 16.93,
+      "change_pct": 0.06,
       "extra_data": {
-        "regular_market_price": 37.83,
+        "regular_market_price": 16.93,
         "pre_market_price": null,
         "post_market_price": null,
-        "prev_close": 37.43
+        "prev_close": 16.92
       },
-      "kd_k": 80.97,
-      "kd_d": 80.26
+      "kd_k": 80.18,
+      "kd_d": 67.42
+    },
+    {
+      "symbol": "00640L.TW",
+      "name": "富邦日本正2",
+      "current_price": 98.3,
+      "change_pct": 0.87,
+      "extra_data": {
+        "regular_market_price": 98.3,
+        "pre_market_price": null,
+        "post_market_price": null,
+        "prev_close": 97.45
+      },
+      "kd_k": 83.4,
+      "kd_d": 67.73
+    },
+    {
+      "symbol": "00645.TW",
+      "name": "富邦日本",
+      "current_price": 55.7,
+      "change_pct": 0.54,
+      "extra_data": {
+        "regular_market_price": 55.7,
+        "pre_market_price": null,
+        "post_market_price": null,
+        "prev_close": 55.4
+      },
+      "kd_k": 84.05,
+      "kd_d": 68.91
+    },
+    {
+      "symbol": "00715L.TW",
+      "name": "期街口布蘭特正2",
+      "current_price": 67.5,
+      "change_pct": 6.89,
+      "extra_data": {
+        "regular_market_price": 67.5,
+        "pre_market_price": null,
+        "post_market_price": null,
+        "prev_close": 63.15
+      },
+      "kd_k": 82.3,
+      "kd_d": 63.26
     },
     {
       "symbol": "TSLA",
       "name": "Tesla Inc.",
-      "current_price": 422.56,
-      "change_pct": 2.13,
+      "current_price": 422.8585,
+      "change_pct": -0.38,
       "extra_data": {
-        "regular_market_price": 422.56,
+        "regular_market_price": 422.8585,
         "pre_market_price": null,
         "post_market_price": null,
-        "prev_close": 413.73
+        "prev_close": 424.46
       },
-      "kd_k": 84.33,
-      "kd_d": 71.6
+      "kd_k": 88.92,
+      "kd_d": 77.55
+    },
+    {
+      "symbol": "PLTR",
+      "name": "Palantir Technologies Inc.",
+      "current_price": 181.605,
+      "change_pct": 0.58,
+      "extra_data": {
+        "regular_market_price": 181.605,
+        "pre_market_price": null,
+        "post_market_price": null,
+        "prev_close": 180.55
+      },
+      "kd_k": 84.07,
+      "kd_d": 69.52
     },
     {
       "symbol": "TSLL",
       "name": "Direxion Daily TSLA Bull 2X Shares",
-      "current_price": 11.8242,
-      "change_pct": 4.55,
+      "current_price": 11.8401,
+      "change_pct": -1.0,
       "extra_data": {
-        "regular_market_price": 11.8242,
+        "regular_market_price": 11.8401,
         "pre_market_price": null,
         "post_market_price": null,
-        "prev_close": 11.31
+        "prev_close": 11.96
       },
-      "kd_k": 82.15,
-      "kd_d": 68.03
+      "kd_k": 87.43,
+      "kd_d": 74.69
     }
   ],
   "oversold_stocks": [
     {
       "symbol": "MSFT",
       "name": "Microsoft Corp.",
-      "current_price": 475.27,
-      "change_pct": -2.45,
+      "current_price": 471.885,
+      "change_pct": -0.75,
       "extra_data": {
-        "regular_market_price": 475.27,
+        "regular_market_price": 471.885,
         "pre_market_price": null,
         "post_market_price": null,
-        "prev_close": 487.2
+        "prev_close": 475.46
       },
-      "kd_k": 17.79,
-      "kd_d": 21.25
+      "kd_k": 14.12,
+      "kd_d": 18.9
     },
     {
       "symbol": "MSFU",
       "name": "Direxion Daily MSFT Bull 2X Shares",
-      "current_price": 32.7976,
-      "change_pct": -4.57,
+      "current_price": 32.34,
+      "change_pct": -1.67,
       "extra_data": {
-        "regular_market_price": 32.7976,
+        "regular_market_price": 32.34,
         "pre_market_price": null,
         "post_market_price": null,
-        "prev_close": 34.37
+        "prev_close": 32.89
       },
-      "kd_k": 16.38,
-      "kd_d": 19.83
+      "kd_k": 13.15,
+      "kd_d": 17.69
     }
   ],
   "errors": []
