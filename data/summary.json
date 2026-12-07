@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-07T08:58:24.824921",
+  "timestamp": "2026-12-07T17:34:33.159975",
   "date": "2026-12-07",
   "macro": {
     "us10y": {
@@ -7,125 +7,55 @@
       "change": -0.054
     },
     "dxy": {
-      "value": 104.94,
-      "change": 0.04
+      "value": 104.72,
+      "change": 0.0
     },
     "fear_greed": {
-      "value": 21.67,
-      "change": 3.21,
+      "value": 21.65,
+      "change": -0.02,
       "label": "VIX Index",
-      "timestamp": "2026-12-07T08:58:21.246954"
+      "timestamp": "2026-12-07T17:34:29.351981"
     },
     "btc": {
-      "value": 46205.0,
-      "change_pct": 0
+      "value": 48315.0,
+      "change_pct": 4.11
     }
   },
   "stocks_processed": 125,
   "stocks_successful": 125,
   "stocks_failed": 0,
   "new_alerts": 0,
-  "overbought_count": 15,
+  "overbought_count": 10,
   "oversold_count": 3,
-  "normal_count": 107,
+  "normal_count": 112,
   "overbought_stocks": [
     {
       "symbol": "00640L.TW",
       "name": "富邦日本正2",
-      "current_price": 98.55,
-      "change_pct": -2.57,
+      "current_price": 97.05,
+      "change_pct": -1.52,
       "extra_data": {
-        "regular_market_price": 98.55,
+        "regular_market_price": 97.05,
         "pre_market_price": null,
         "post_market_price": null,
-        "prev_close": 101.15
+        "prev_close": 98.55
       },
-      "kd_k": 85.91,
-      "kd_d": 78.5
-    },
-    {
-      "symbol": "00645.TW",
-      "name": "富邦日本",
-      "current_price": 55.65,
-      "change_pct": -1.42,
-      "extra_data": {
-        "regular_market_price": 55.65,
-        "pre_market_price": null,
-        "post_market_price": null,
-        "prev_close": 56.45
-      },
-      "kd_k": 84.71,
-      "kd_d": 78.65
-    },
-    {
-      "symbol": "00852L.TW",
-      "name": "國泰美國道瓊正2",
-      "current_price": 32.17,
-      "change_pct": -0.59,
-      "extra_data": {
-        "regular_market_price": 32.17,
-        "pre_market_price": null,
-        "post_market_price": null,
-        "prev_close": 32.36
-      },
-      "kd_k": 86.06,
-      "kd_d": 73.22
-    },
-    {
-      "symbol": "00858.TWO",
-      "name": "永豐美國500大",
-      "current_price": 35.24,
-      "change_pct": -1.01,
-      "extra_data": {
-        "regular_market_price": 35.24,
-        "pre_market_price": null,
-        "post_market_price": null,
-        "prev_close": 35.6
-      },
-      "kd_k": 80.62,
-      "kd_d": 74.36
+      "kd_k": 80.36,
+      "kd_d": 79.12
     },
     {
       "symbol": "00955.TWO",
       "name": "中信日本商社",
-      "current_price": 16.21,
-      "change_pct": -0.31,
+      "current_price": 16.06,
+      "change_pct": -0.93,
       "extra_data": {
-        "regular_market_price": 16.21,
+        "regular_market_price": 16.06,
         "pre_market_price": null,
         "post_market_price": null,
-        "prev_close": 16.26
+        "prev_close": 16.21
       },
-      "kd_k": 85.49,
-      "kd_d": 72.95
-    },
-    {
-      "symbol": "00980A.TW",
-      "name": "主動野村臺灣優選",
-      "current_price": 19.15,
-      "change_pct": -3.09,
-      "extra_data": {
-        "regular_market_price": 19.15,
-        "pre_market_price": null,
-        "post_market_price": null,
-        "prev_close": 19.76
-      },
-      "kd_k": 81.0,
-      "kd_d": 73.77
-    },
-    {
-      "symbol": "00992A.TW",
-      "name": "主動群益科技創新",
-      "current_price": 13.56,
-      "change_pct": -4.44,
-      "extra_data": {
-        "regular_market_price": 13.56,
-        "pre_market_price": null,
-        "post_market_price": null,
-        "prev_close": 14.19
-      },
-      "kd_k": 80.32,
-      "kd_d": 72.97
+      "kd_k": 81.48,
+      "kd_d": 75.79
     },
     {
       "symbol": "TSLA",
@@ -134,8 +64,8 @@
       "change_pct": -3.32,
       "extra_data": {
         "regular_market_price": 410.65,
-        "pre_market_price": null,
-        "post_market_price": 405.3199,
+        "pre_market_price": 411.13,
+        "post_market_price": null,
         "prev_close": 424.76
       },
       "kd_k": 84.45,
@@ -148,8 +78,8 @@
       "change_pct": -2.12,
       "extra_data": {
         "regular_market_price": 177.92,
-        "pre_market_price": null,
-        "post_market_price": 174.55,
+        "pre_market_price": 177.89,
+        "post_market_price": null,
         "prev_close": 181.77
       },
       "kd_k": 84.98,
@@ -162,8 +92,8 @@
       "change_pct": -1.2,
       "extra_data": {
         "regular_market_price": 150.86,
-        "pre_market_price": null,
-        "post_market_price": 150.45,
+        "pre_market_price": 150.47,
+        "post_market_price": null,
         "prev_close": 152.7
       },
       "kd_k": 83.06,
@@ -176,8 +106,8 @@
       "change_pct": -1.49,
       "extra_data": {
         "regular_market_price": 669.37,
-        "pre_market_price": null,
-        "post_market_price": 665.21,
+        "pre_market_price": 670.76,
+        "post_market_price": null,
         "prev_close": 679.48
       },
       "kd_k": 80.44,
@@ -190,8 +120,8 @@
       "change_pct": -1.5,
       "extra_data": {
         "regular_market_price": 728.08,
-        "pre_market_price": null,
-        "post_market_price": 723.3,
+        "pre_market_price": 729.68,
+        "post_market_price": null,
         "prev_close": 739.18
       },
       "kd_k": 80.4,
@@ -204,8 +134,8 @@
       "change_pct": -0.81,
       "extra_data": {
         "regular_market_price": 507.56,
-        "pre_market_price": null,
-        "post_market_price": 506.7,
+        "pre_market_price": 508.55,
+        "post_market_price": null,
         "prev_close": 511.73
       },
       "kd_k": 80.23,
@@ -218,8 +148,8 @@
       "change_pct": -6.71,
       "extra_data": {
         "regular_market_price": 11.13,
-        "pre_market_price": null,
-        "post_market_price": 10.845,
+        "pre_market_price": 11.15,
+        "post_market_price": null,
         "prev_close": 11.93
       },
       "kd_k": 82.6,
@@ -232,8 +162,8 @@
       "change_pct": -5.25,
       "extra_data": {
         "regular_market_price": 42.23,
-        "pre_market_price": null,
-        "post_market_price": 40.9916,
+        "pre_market_price": 41.15,
+        "post_market_price": null,
         "prev_close": 44.57
       },
       "kd_k": 81.54,
@@ -244,16 +174,16 @@
     {
       "symbol": "00885.TW",
       "name": "富邦越南",
-      "current_price": 16.85,
-      "change_pct": -0.35,
+      "current_price": 17.03,
+      "change_pct": 1.07,
       "extra_data": {
-        "regular_market_price": 16.85,
+        "regular_market_price": 17.03,
         "pre_market_price": null,
         "post_market_price": null,
-        "prev_close": 16.91
+        "prev_close": 16.85
       },
-      "kd_k": 13.48,
-      "kd_d": 19.13
+      "kd_k": 17.12,
+      "kd_d": 18.46
     },
     {
       "symbol": "MSFT",
@@ -262,8 +192,8 @@
       "change_pct": -3.66,
       "extra_data": {
         "regular_market_price": 450.0,
-        "pre_market_price": null,
-        "post_market_price": 446.4939,
+        "pre_market_price": 453.26,
+        "post_market_price": null,
         "prev_close": 467.11
       },
       "kd_k": 10.32,
@@ -276,8 +206,8 @@
       "change_pct": -7.45,
       "extra_data": {
         "regular_market_price": 29.31,
-        "pre_market_price": null,
-        "post_market_price": 29.15,
+        "pre_market_price": 29.59,
+        "post_market_price": null,
         "prev_close": 31.67
       },
       "kd_k": 9.6,
