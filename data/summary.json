@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-08T07:36:02.920716",
+  "timestamp": "2026-12-08T17:51:54.454411",
   "date": "2026-12-08",
   "macro": {
     "us10y": {
@@ -7,56 +7,28 @@
       "change": -0.018
     },
     "dxy": {
-      "value": 104.68,
-      "change": 0.0
+      "value": 104.82,
+      "change": 0.18
     },
     "fear_greed": {
-      "value": 23.26,
-      "change": 1.59,
+      "value": 21.93,
+      "change": -1.33,
       "label": "VIX Index",
-      "timestamp": "2026-12-08T07:35:58.618150"
+      "timestamp": "2026-12-08T17:51:48.810168"
     },
     "btc": {
-      "value": 47870.0,
-      "change_pct": 3.15
+      "value": 47678.0,
+      "change_pct": 0.58
     }
   },
   "stocks_processed": 125,
   "stocks_successful": 125,
   "stocks_failed": 0,
-  "new_alerts": 8,
-  "overbought_count": 3,
+  "new_alerts": 0,
+  "overbought_count": 1,
   "oversold_count": 5,
-  "normal_count": 117,
+  "normal_count": 119,
   "overbought_stocks": [
-    {
-      "symbol": "00640L.TW",
-      "name": "富邦日本正2",
-      "current_price": 97.05,
-      "change_pct": -1.52,
-      "extra_data": {
-        "regular_market_price": 97.05,
-        "pre_market_price": null,
-        "post_market_price": null,
-        "prev_close": 98.55
-      },
-      "kd_k": 80.36,
-      "kd_d": 79.12
-    },
-    {
-      "symbol": "00955.TWO",
-      "name": "中信日本商社",
-      "current_price": 16.06,
-      "change_pct": -0.93,
-      "extra_data": {
-        "regular_market_price": 16.06,
-        "pre_market_price": null,
-        "post_market_price": null,
-        "prev_close": 16.21
-      },
-      "kd_k": 81.48,
-      "kd_d": 75.79
-    },
     {
       "symbol": "PLTR",
       "name": "Palantir Technologies Inc.",
@@ -64,8 +36,8 @@
       "change_pct": -0.2,
       "extra_data": {
         "regular_market_price": 177.56,
-        "pre_market_price": null,
-        "post_market_price": 178.0016,
+        "pre_market_price": 179.57,
+        "post_market_price": null,
         "prev_close": 177.92
       },
       "kd_k": 82.67,
@@ -76,16 +48,16 @@
     {
       "symbol": "00885.TW",
       "name": "富邦越南",
-      "current_price": 17.03,
-      "change_pct": 1.07,
+      "current_price": 17.01,
+      "change_pct": -0.12,
       "extra_data": {
-        "regular_market_price": 17.03,
+        "regular_market_price": 17.01,
         "pre_market_price": null,
         "post_market_price": null,
-        "prev_close": 16.85
+        "prev_close": 17.03
       },
-      "kd_k": 17.12,
-      "kd_d": 18.46
+      "kd_k": 19.24,
+      "kd_d": 18.72
     },
     {
       "symbol": "MSFT",
@@ -94,8 +66,8 @@
       "change_pct": 1.9,
       "extra_data": {
         "regular_market_price": 458.57,
-        "pre_market_price": null,
-        "post_market_price": 459.1273,
+        "pre_market_price": 461.83,
+        "post_market_price": null,
         "prev_close": 450.0
       },
       "kd_k": 14.32,
@@ -108,8 +80,8 @@
       "change_pct": 3.79,
       "extra_data": {
         "regular_market_price": 30.42,
-        "pre_market_price": null,
-        "post_market_price": 30.5415,
+        "pre_market_price": 30.87,
+        "post_market_price": null,
         "prev_close": 29.31
       },
       "kd_k": 13.23,
@@ -122,8 +94,8 @@
       "change_pct": -1.69,
       "extra_data": {
         "regular_market_price": 214.91,
-        "pre_market_price": null,
-        "post_market_price": 215.5,
+        "pre_market_price": 216.35,
+        "post_market_price": null,
         "prev_close": 218.6
       },
       "kd_k": 19.71,
@@ -137,7 +109,7 @@
       "extra_data": {
         "regular_market_price": 2.825,
         "pre_market_price": null,
-        "post_market_price": 2.8485,
+        "post_market_price": null,
         "prev_close": 2.94
       },
       "kd_k": 17.04,
