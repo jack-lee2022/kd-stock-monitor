@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-09T05:45:51.079178",
+  "timestamp": "2026-12-09T14:26:05.157159",
   "date": "2026-12-09",
   "macro": {
     "us10y": {
@@ -7,27 +7,27 @@
       "change": 0.0
     },
     "dxy": {
-      "value": 104.74,
-      "change": 0.1
+      "value": 104.76,
+      "change": 0.02
     },
     "fear_greed": {
       "value": 21.83,
       "change": -1.43,
       "label": "VIX Index",
-      "timestamp": "2026-12-09T05:45:47.359281"
+      "timestamp": "2026-12-09T14:26:02.585443"
     },
     "btc": {
-      "value": 47494.0,
-      "change_pct": 0.19
+      "value": 47590.0,
+      "change_pct": 0
     }
   },
   "stocks_processed": 125,
   "stocks_successful": 125,
   "stocks_failed": 0,
-  "new_alerts": 6,
+  "new_alerts": 1,
   "overbought_count": 3,
-  "oversold_count": 3,
-  "normal_count": 119,
+  "oversold_count": 4,
+  "normal_count": 118,
   "overbought_stocks": [
     {
       "symbol": "META",
@@ -37,7 +37,7 @@
       "extra_data": {
         "regular_market_price": 660.62,
         "pre_market_price": null,
-        "post_market_price": 657.2084,
+        "post_market_price": 655.26,
         "prev_close": 650.6
       },
       "kd_k": 83.43,
@@ -51,10 +51,10 @@
       "extra_data": {
         "regular_market_price": 184.42,
         "pre_market_price": null,
-        "post_market_price": 184.18,
+        "post_market_price": 183.5217,
         "prev_close": 177.56
       },
-      "kd_k": 86.02,
+      "kd_k": 86.0,
       "kd_d": 82.14
     },
     {
@@ -65,7 +65,7 @@
       "extra_data": {
         "regular_market_price": 25.01,
         "pre_market_price": null,
-        "post_market_price": 24.9707,
+        "post_market_price": 24.7439,
         "prev_close": 24.27
       },
       "kd_k": 82.62,
@@ -76,16 +76,30 @@
     {
       "symbol": "00885.TW",
       "name": "富邦越南",
-      "current_price": 17.01,
-      "change_pct": -0.12,
+      "current_price": 16.92,
+      "change_pct": -0.53,
       "extra_data": {
-        "regular_market_price": 17.01,
+        "regular_market_price": 16.92,
         "pre_market_price": null,
         "post_market_price": null,
-        "prev_close": 17.03
+        "prev_close": 17.01
       },
-      "kd_k": 19.24,
-      "kd_d": 18.72
+      "kd_k": 22.35,
+      "kd_d": 19.93
+    },
+    {
+      "symbol": "00926.TW",
+      "name": "凱基全球菁英55",
+      "current_price": 25.83,
+      "change_pct": -0.58,
+      "extra_data": {
+        "regular_market_price": 25.83,
+        "pre_market_price": null,
+        "post_market_price": null,
+        "prev_close": 25.98
+      },
+      "kd_k": 18.86,
+      "kd_d": 34.93
     },
     {
       "symbol": "MSFT",
@@ -95,7 +109,7 @@
       "extra_data": {
         "regular_market_price": 476.88,
         "pre_market_price": null,
-        "post_market_price": 471.8,
+        "post_market_price": 471.4467,
         "prev_close": 458.57
       },
       "kd_k": 28.41,
@@ -109,7 +123,7 @@
       "extra_data": {
         "regular_market_price": 32.83,
         "pre_market_price": null,
-        "post_market_price": 32.2735,
+        "post_market_price": 32.09,
         "prev_close": 30.42
       },
       "kd_k": 26.61,
