@@ -1,75 +1,47 @@
 {
-  "timestamp": "2026-12-09T14:26:05.157159",
-  "date": "2026-12-09",
+  "timestamp": "2026-12-10T06:03:05.949951",
+  "date": "2026-12-10",
   "macro": {
     "us10y": {
-      "value": 5.004,
-      "change": 0.0
+      "value": 4.937,
+      "change": -0.067
     },
     "dxy": {
-      "value": 104.76,
-      "change": 0.02
+      "value": 104.57,
+      "change": -0.17
     },
     "fear_greed": {
-      "value": 21.83,
-      "change": -1.43,
+      "value": 20.73,
+      "change": -1.1,
       "label": "VIX Index",
-      "timestamp": "2026-12-09T14:26:02.585443"
+      "timestamp": "2026-12-10T06:03:00.054306"
     },
     "btc": {
-      "value": 47590.0,
-      "change_pct": 0
+      "value": 50010.0,
+      "change_pct": 5.73
     }
   },
   "stocks_processed": 125,
   "stocks_successful": 125,
   "stocks_failed": 0,
-  "new_alerts": 1,
-  "overbought_count": 3,
+  "new_alerts": 5,
+  "overbought_count": 1,
   "oversold_count": 4,
-  "normal_count": 118,
+  "normal_count": 120,
   "overbought_stocks": [
-    {
-      "symbol": "META",
-      "name": "Meta Platforms Inc.",
-      "current_price": 660.62,
-      "change_pct": 1.54,
-      "extra_data": {
-        "regular_market_price": 660.62,
-        "pre_market_price": null,
-        "post_market_price": 655.26,
-        "prev_close": 650.6
-      },
-      "kd_k": 83.43,
-      "kd_d": 77.35
-    },
     {
       "symbol": "PLTR",
       "name": "Palantir Technologies Inc.",
-      "current_price": 184.42,
-      "change_pct": 3.86,
+      "current_price": 188.41,
+      "change_pct": 2.16,
       "extra_data": {
-        "regular_market_price": 184.42,
+        "regular_market_price": 188.41,
         "pre_market_price": null,
-        "post_market_price": 183.5217,
-        "prev_close": 177.56
+        "post_market_price": 188.6,
+        "prev_close": 184.42
       },
-      "kd_k": 86.0,
-      "kd_d": 82.14
-    },
-    {
-      "symbol": "FBL",
-      "name": "GraniteShares 2x Long META Daily ETF",
-      "current_price": 25.01,
-      "change_pct": 3.05,
-      "extra_data": {
-        "regular_market_price": 25.01,
-        "pre_market_price": null,
-        "post_market_price": 24.7439,
-        "prev_close": 24.27
-      },
-      "kd_k": 82.62,
-      "kd_d": 76.16
+      "kd_k": 89.39,
+      "kd_d": 84.55
     }
   ],
   "oversold_stocks": [
@@ -102,32 +74,32 @@
       "kd_d": 34.93
     },
     {
-      "symbol": "MSFT",
-      "name": "Microsoft Corp.",
-      "current_price": 476.88,
-      "change_pct": 3.99,
+      "symbol": "ADBE",
+      "name": "Adobe Inc.",
+      "current_price": 208.1,
+      "change_pct": -5.66,
       "extra_data": {
-        "regular_market_price": 476.88,
+        "regular_market_price": 208.1,
         "pre_market_price": null,
-        "post_market_price": 471.4467,
-        "prev_close": 458.57
+        "post_market_price": 197.14,
+        "prev_close": 220.58
       },
-      "kd_k": 28.41,
-      "kd_d": 19.31
+      "kd_k": 17.13,
+      "kd_d": 22.63
     },
     {
-      "symbol": "MSFU",
-      "name": "Direxion Daily MSFT Bull 2X Shares",
-      "current_price": 32.83,
-      "change_pct": 7.92,
+      "symbol": "ADBG",
+      "name": "Leverage Shares 2X Long ADBE Daily ETF",
+      "current_price": 2.65,
+      "change_pct": -11.07,
       "extra_data": {
-        "regular_market_price": 32.83,
+        "regular_market_price": 2.65,
         "pre_market_price": null,
-        "post_market_price": 32.09,
-        "prev_close": 30.42
+        "post_market_price": 2.3548,
+        "prev_close": 2.98
       },
-      "kd_k": 26.61,
-      "kd_d": 18.04
+      "kd_k": 15.15,
+      "kd_d": 19.92
     }
   ],
   "errors": []
