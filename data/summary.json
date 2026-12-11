@@ -1,147 +1,539 @@
 {
-  "timestamp": "2026-12-10T19:04:44.763806",
-  "date": "2026-12-10",
+  "timestamp": "2026-12-11T13:18:12.615784",
+  "date": "2026-12-11",
   "macro": {
     "us10y": {
-      "value": 4.937,
-      "change": -0.067
+      "value": 4.929,
+      "change": -0.008
     },
     "dxy": {
-      "value": 104.78,
-      "change": 0.12
+      "value": 105.61,
+      "change": -0.06
     },
     "fear_greed": {
-      "value": 21.52,
-      "change": 0.79,
+      "value": 26.23,
+      "change": 5.5,
       "label": "VIX Index",
-      "timestamp": "2026-12-10T19:04:40.458319"
+      "timestamp": "2026-12-11T13:18:08.308358"
     },
     "btc": {
-      "value": 47868.0,
-      "change_pct": -5.06
+      "value": 46705.0,
+      "change_pct": 0
     }
   },
   "stocks_processed": 125,
   "stocks_successful": 125,
   "stocks_failed": 0,
-  "new_alerts": 4,
-  "overbought_count": 3,
-  "oversold_count": 5,
-  "normal_count": 117,
+  "new_alerts": 36,
+  "overbought_count": 1,
+  "oversold_count": 35,
+  "normal_count": 89,
   "overbought_stocks": [
-    {
-      "symbol": "00635U.TW",
-      "name": "期元大S&P黃金",
-      "current_price": 38.88,
-      "change_pct": 0.8,
-      "extra_data": {
-        "regular_market_price": 38.88,
-        "pre_market_price": null,
-        "post_market_price": null,
-        "prev_close": 38.57
-      },
-      "kd_k": 84.81,
-      "kd_d": 71.79
-    },
-    {
-      "symbol": "00708L.TW",
-      "name": "期元大S&P黃金正2",
-      "current_price": 58.2,
-      "change_pct": 1.66,
-      "extra_data": {
-        "regular_market_price": 58.2,
-        "pre_market_price": null,
-        "post_market_price": null,
-        "prev_close": 57.25
-      },
-      "kd_k": 83.31,
-      "kd_d": 69.94
-    },
     {
       "symbol": "PLTR",
       "name": "Palantir Technologies Inc.",
-      "current_price": 188.41,
-      "change_pct": 2.16,
+      "current_price": 180.87,
+      "change_pct": -4.0,
       "extra_data": {
-        "regular_market_price": 188.41,
-        "pre_market_price": 185.5,
-        "post_market_price": null,
-        "prev_close": 184.42
+        "regular_market_price": 180.87,
+        "pre_market_price": null,
+        "post_market_price": 178.8,
+        "prev_close": 188.41
       },
-      "kd_k": 89.39,
-      "kd_d": 84.55
+      "kd_k": 77.12,
+      "kd_d": 82.08
     }
   ],
   "oversold_stocks": [
     {
-      "symbol": "00895.TW",
-      "name": "富邦未來車",
-      "current_price": 42.02,
-      "change_pct": 1.25,
+      "symbol": "0050.TW",
+      "name": "元大台灣50",
+      "current_price": 86.25,
+      "change_pct": -5.32,
       "extra_data": {
-        "regular_market_price": 42.02,
+        "regular_market_price": 86.25,
         "pre_market_price": null,
         "post_market_price": null,
-        "prev_close": 41.5
+        "prev_close": 91.1
       },
-      "kd_k": 19.76,
-      "kd_d": 30.49
+      "kd_k": 18.58,
+      "kd_d": 35.56
+    },
+    {
+      "symbol": "006208.TW",
+      "name": "富邦台50",
+      "current_price": 193.8,
+      "change_pct": -5.76,
+      "extra_data": {
+        "regular_market_price": 193.8,
+        "pre_market_price": null,
+        "post_market_price": null,
+        "prev_close": 205.65
+      },
+      "kd_k": 18.91,
+      "kd_d": 35.86
+    },
+    {
+      "symbol": "00631L.TW",
+      "name": "元大台灣50正2",
+      "current_price": 21.8,
+      "change_pct": -11.27,
+      "extra_data": {
+        "regular_market_price": 21.8,
+        "pre_market_price": null,
+        "post_market_price": null,
+        "prev_close": 24.57
+      },
+      "kd_k": 17.94,
+      "kd_d": 34.49
+    },
+    {
+      "symbol": "00647L.TW",
+      "name": "元大S&P500正2",
+      "current_price": 116.6,
+      "change_pct": -5.32,
+      "extra_data": {
+        "regular_market_price": 116.6,
+        "pre_market_price": null,
+        "post_market_price": null,
+        "prev_close": 123.15
+      },
+      "kd_k": 15.17,
+      "kd_d": 26.7
+    },
+    {
+      "symbol": "00663L.TW",
+      "name": "國泰臺灣加權正2",
+      "current_price": 61.0,
+      "change_pct": -12.1,
+      "extra_data": {
+        "regular_market_price": 61.0,
+        "pre_market_price": null,
+        "post_market_price": null,
+        "prev_close": 69.4
+      },
+      "kd_k": 18.67,
+      "kd_d": 35.18
+    },
+    {
+      "symbol": "00685L.TW",
+      "name": "群益臺灣加權正2",
+      "current_price": 7.04,
+      "change_pct": -12.11,
+      "extra_data": {
+        "regular_market_price": 7.04,
+        "pre_market_price": null,
+        "post_market_price": null,
+        "prev_close": 8.01
+      },
+      "kd_k": 19.02,
+      "kd_d": 35.29
+    },
+    {
+      "symbol": "00692.TW",
+      "name": "富邦公司治理",
+      "current_price": 73.25,
+      "change_pct": -5.48,
+      "extra_data": {
+        "regular_market_price": 73.25,
+        "pre_market_price": null,
+        "post_market_price": null,
+        "prev_close": 77.5
+      },
+      "kd_k": 19.44,
+      "kd_d": 36.22
+    },
+    {
+      "symbol": "00731.TW",
+      "name": "復華富時高息低波",
+      "current_price": 83.0,
+      "change_pct": -2.24,
+      "extra_data": {
+        "regular_market_price": 83.0,
+        "pre_market_price": null,
+        "post_market_price": null,
+        "prev_close": 84.9
+      },
+      "kd_k": 15.46,
+      "kd_d": 23.6
+    },
+    {
+      "symbol": "00878.TW",
+      "name": "國泰永續高股息",
+      "current_price": 27.55,
+      "change_pct": -3.16,
+      "extra_data": {
+        "regular_market_price": 27.55,
+        "pre_market_price": null,
+        "post_market_price": null,
+        "prev_close": 28.45
+      },
+      "kd_k": 14.41,
+      "kd_d": 25.89
+    },
+    {
+      "symbol": "00881.TW",
+      "name": "國泰台灣科技龍頭",
+      "current_price": 37.6,
+      "change_pct": -6.23,
+      "extra_data": {
+        "regular_market_price": 37.6,
+        "pre_market_price": null,
+        "post_market_price": null,
+        "prev_close": 40.1
+      },
+      "kd_k": 18.18,
+      "kd_d": 35.79
+    },
+    {
+      "symbol": "00888.TWO",
+      "name": "永豐台灣半導體",
+      "current_price": 24.95,
+      "change_pct": -5.24,
+      "extra_data": {
+        "regular_market_price": 24.95,
+        "pre_market_price": null,
+        "post_market_price": null,
+        "prev_close": 26.33
+      },
+      "kd_k": 18.96,
+      "kd_d": 35.43
+    },
+    {
+      "symbol": "00893.TW",
+      "name": "國泰智能電動車",
+      "current_price": 35.5,
+      "change_pct": -4.13,
+      "extra_data": {
+        "regular_market_price": 35.5,
+        "pre_market_price": null,
+        "post_market_price": null,
+        "prev_close": 37.03
+      },
+      "kd_k": 18.41,
+      "kd_d": 34.42
+    },
+    {
+      "symbol": "00895.TW",
+      "name": "富邦未來車",
+      "current_price": 40.33,
+      "change_pct": -4.02,
+      "extra_data": {
+        "regular_market_price": 40.33,
+        "pre_market_price": null,
+        "post_market_price": null,
+        "prev_close": 42.02
+      },
+      "kd_k": 14.09,
+      "kd_d": 25.02
+    },
+    {
+      "symbol": "00907.TW",
+      "name": "永豐優息存股",
+      "current_price": 16.08,
+      "change_pct": -2.25,
+      "extra_data": {
+        "regular_market_price": 16.08,
+        "pre_market_price": null,
+        "post_market_price": null,
+        "prev_close": 16.45
+      },
+      "kd_k": 19.54,
+      "kd_d": 27.98
+    },
+    {
+      "symbol": "00909.TW",
+      "name": "國泰數位支付服務",
+      "current_price": 28.18,
+      "change_pct": -5.21,
+      "extra_data": {
+        "regular_market_price": 28.18,
+        "pre_market_price": null,
+        "post_market_price": null,
+        "prev_close": 29.73
+      },
+      "kd_k": 18.17,
+      "kd_d": 28.22
+    },
+    {
+      "symbol": "00915.TW",
+      "name": "凱基優選高股息30",
+      "current_price": 27.66,
+      "change_pct": -2.98,
+      "extra_data": {
+        "regular_market_price": 27.66,
+        "pre_market_price": null,
+        "post_market_price": null,
+        "prev_close": 28.51
+      },
+      "kd_k": 18.99,
+      "kd_d": 30.02
+    },
+    {
+      "symbol": "00918.TW",
+      "name": "大華優利高填息30",
+      "current_price": 28.65,
+      "change_pct": -2.82,
+      "extra_data": {
+        "regular_market_price": 28.65,
+        "pre_market_price": null,
+        "post_market_price": null,
+        "prev_close": 29.48
+      },
+      "kd_k": 17.39,
+      "kd_d": 29.28
     },
     {
       "symbol": "00919.TW",
       "name": "群益台灣精選高息",
-      "current_price": 27.31,
-      "change_pct": 0.66,
+      "current_price": 26.49,
+      "change_pct": -3.0,
       "extra_data": {
-        "regular_market_price": 27.31,
+        "regular_market_price": 26.49,
         "pre_market_price": null,
         "post_market_price": null,
-        "prev_close": 27.13
+        "prev_close": 27.31
       },
-      "kd_k": 19.21,
-      "kd_d": 29.64
+      "kd_k": 13.05,
+      "kd_d": 24.11
+    },
+    {
+      "symbol": "00923.TW",
+      "name": "群益台ESG低碳50",
+      "current_price": 31.02,
+      "change_pct": -5.77,
+      "extra_data": {
+        "regular_market_price": 31.02,
+        "pre_market_price": null,
+        "post_market_price": null,
+        "prev_close": 32.92
+      },
+      "kd_k": 18.76,
+      "kd_d": 35.56
+    },
+    {
+      "symbol": "00924.TW",
+      "name": "復華 S&P 500 成長",
+      "current_price": 29.74,
+      "change_pct": -2.87,
+      "extra_data": {
+        "regular_market_price": 29.74,
+        "pre_market_price": null,
+        "post_market_price": null,
+        "prev_close": 30.62
+      },
+      "kd_k": 18.32,
+      "kd_d": 32.02
     },
     {
       "symbol": "00926.TW",
       "name": "凱基全球菁英55",
-      "current_price": 26.0,
-      "change_pct": 0.66,
+      "current_price": 25.37,
+      "change_pct": -2.42,
       "extra_data": {
-        "regular_market_price": 26.0,
+        "regular_market_price": 25.37,
         "pre_market_price": null,
         "post_market_price": null,
-        "prev_close": 25.83
+        "prev_close": 26.0
       },
-      "kd_k": 17.88,
-      "kd_d": 29.25
+      "kd_k": 11.92,
+      "kd_d": 23.47
+    },
+    {
+      "symbol": "00935.TW",
+      "name": "野村臺灣創新科技50",
+      "current_price": 41.7,
+      "change_pct": -7.72,
+      "extra_data": {
+        "regular_market_price": 41.7,
+        "pre_market_price": null,
+        "post_market_price": null,
+        "prev_close": 45.19
+      },
+      "kd_k": 19.27,
+      "kd_d": 36.49
+    },
+    {
+      "symbol": "00939.TW",
+      "name": "統一台灣高息動能",
+      "current_price": 20.39,
+      "change_pct": -2.77,
+      "extra_data": {
+        "regular_market_price": 20.39,
+        "pre_market_price": null,
+        "post_market_price": null,
+        "prev_close": 20.97
+      },
+      "kd_k": 15.9,
+      "kd_d": 23.11
+    },
+    {
+      "symbol": "009815.TWO",
+      "name": "大華美國MAG7+",
+      "current_price": 10.14,
+      "change_pct": -3.34,
+      "extra_data": {
+        "regular_market_price": 10.14,
+        "pre_market_price": null,
+        "post_market_price": null,
+        "prev_close": 10.49
+      },
+      "kd_k": 14.79,
+      "kd_d": 24.34
+    },
+    {
+      "symbol": "2317.TW",
+      "name": "鴻海",
+      "current_price": 207.0,
+      "change_pct": -2.82,
+      "extra_data": {
+        "regular_market_price": 207.0,
+        "pre_market_price": null,
+        "post_market_price": null,
+        "prev_close": 213.0
+      },
+      "kd_k": 19.58,
+      "kd_d": 35.38
+    },
+    {
+      "symbol": "2330.TW",
+      "name": "台積電",
+      "current_price": 2020.0,
+      "change_pct": -4.27,
+      "extra_data": {
+        "regular_market_price": 2020.0,
+        "pre_market_price": null,
+        "post_market_price": null,
+        "prev_close": 2110.0
+      },
+      "kd_k": 18.33,
+      "kd_d": 34.92
+    },
+    {
+      "symbol": "MSFT",
+      "name": "Microsoft Corp.",
+      "current_price": 441.6,
+      "change_pct": -3.56,
+      "extra_data": {
+        "regular_market_price": 441.6,
+        "pre_market_price": null,
+        "post_market_price": 440.02,
+        "prev_close": 457.89
+      },
+      "kd_k": 18.01,
+      "kd_d": 20.4
+    },
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA Corp.",
+      "current_price": 125.57,
+      "change_pct": -5.46,
+      "extra_data": {
+        "regular_market_price": 125.57,
+        "pre_market_price": null,
+        "post_market_price": 125.15,
+        "prev_close": 132.82
+      },
+      "kd_k": 15.36,
+      "kd_d": 26.29
+    },
+    {
+      "symbol": "MSFU",
+      "name": "Direxion Daily MSFT Bull 2X Shares",
+      "current_price": 26.37,
+      "change_pct": -7.66,
+      "extra_data": {
+        "regular_market_price": 26.37,
+        "pre_market_price": null,
+        "post_market_price": 26.2,
+        "prev_close": 28.5583
+      },
+      "kd_k": 12.9,
+      "kd_d": 15.42
+    },
+    {
+      "symbol": "NVDL",
+      "name": "GraniteShares 2x Long NVDA Daily ETF",
+      "current_price": 9.41,
+      "change_pct": -11.14,
+      "extra_data": {
+        "regular_market_price": 9.41,
+        "pre_market_price": null,
+        "post_market_price": 9.3285,
+        "prev_close": 10.59
+      },
+      "kd_k": 13.78,
+      "kd_d": 23.21
+    },
+    {
+      "symbol": "TSMX",
+      "name": "Direxion Daily TSM Bull 2X Shares",
+      "current_price": 33.66,
+      "change_pct": -11.25,
+      "extra_data": {
+        "regular_market_price": 33.66,
+        "pre_market_price": null,
+        "post_market_price": 33.1679,
+        "prev_close": 37.9251
+      },
+      "kd_k": 8.85,
+      "kd_d": 17.6
     },
     {
       "symbol": "ADBE",
       "name": "Adobe Inc.",
-      "current_price": 208.1,
-      "change_pct": -5.66,
+      "current_price": 204.015,
+      "change_pct": -1.96,
       "extra_data": {
-        "regular_market_price": 208.1,
-        "pre_market_price": 195.6,
-        "post_market_price": null,
-        "prev_close": 220.58
+        "regular_market_price": 204.015,
+        "pre_market_price": null,
+        "post_market_price": 201.6401,
+        "prev_close": 208.1
       },
-      "kd_k": 17.13,
-      "kd_d": 22.63
+      "kd_k": 17.63,
+      "kd_d": 20.97
     },
     {
       "symbol": "ADBG",
       "name": "Leverage Shares 2X Long ADBE Daily ETF",
-      "current_price": 2.65,
-      "change_pct": -11.07,
+      "current_price": 2.54,
+      "change_pct": -4.15,
       "extra_data": {
-        "regular_market_price": 2.65,
-        "pre_market_price": 2.3609,
-        "post_market_price": null,
-        "prev_close": 2.98
+        "regular_market_price": 2.54,
+        "pre_market_price": null,
+        "post_market_price": 2.5,
+        "prev_close": 2.65
       },
-      "kd_k": 15.15,
-      "kd_d": 19.92
+      "kd_k": 15.37,
+      "kd_d": 18.4
+    },
+    {
+      "symbol": "QCOM",
+      "name": "QUALCOMM Incorporated",
+      "current_price": 151.96,
+      "change_pct": -5.6,
+      "extra_data": {
+        "regular_market_price": 151.96,
+        "pre_market_price": null,
+        "post_market_price": 151.6688,
+        "prev_close": 160.97
+      },
+      "kd_k": 18.07,
+      "kd_d": 30.44
+    },
+    {
+      "symbol": "QCML",
+      "name": "GraniteShares 2x Long QCOM Daily ETF",
+      "current_price": 11.37,
+      "change_pct": -11.17,
+      "extra_data": {
+        "regular_market_price": 11.37,
+        "pre_market_price": null,
+        "post_market_price": 11.35,
+        "prev_close": 12.8
+      },
+      "kd_k": 16.35,
+      "kd_d": 28.62
     }
   ],
   "errors": []
