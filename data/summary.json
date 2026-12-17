@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17T11:01:08.717767",
+  "timestamp": "2026-12-17T17:36:31.409696",
   "date": "2026-12-17",
   "macro": {
     "us10y": {
@@ -7,18 +7,18 @@
       "change": 0.056
     },
     "dxy": {
-      "value": 106.47,
-      "change": 0.75
+      "value": 106.25,
+      "change": -0.37
     },
     "fear_greed": {
-      "value": 23.77,
-      "change": -1.63,
+      "value": 22.24,
+      "change": -1.53,
       "label": "VIX Index",
-      "timestamp": "2026-12-17T11:01:02.668867"
+      "timestamp": "2026-12-17T17:36:27.834734"
     },
     "btc": {
-      "value": 44698.0,
-      "change_pct": 0
+      "value": 44949.0,
+      "change_pct": 2.18
     }
   },
   "stocks_processed": 125,
@@ -26,121 +26,93 @@
   "stocks_failed": 0,
   "new_alerts": 0,
   "overbought_count": 0,
-  "oversold_count": 30,
-  "normal_count": 95,
+  "oversold_count": 28,
+  "normal_count": 97,
   "overbought_stocks": [],
   "oversold_stocks": [
     {
-      "symbol": "00647L.TW",
-      "name": "元大S&P500正2",
-      "current_price": 115.5,
-      "change_pct": 1.23,
-      "extra_data": {
-        "regular_market_price": 115.5,
-        "pre_market_price": null,
-        "post_market_price": null,
-        "prev_close": 114.1
-      },
-      "kd_k": 20.41,
-      "kd_d": 19.71
-    },
-    {
       "symbol": "00852L.TW",
       "name": "國泰美國道瓊正2",
-      "current_price": 28.6,
-      "change_pct": 0.81,
+      "current_price": 28.53,
+      "change_pct": 0.56,
       "extra_data": {
-        "regular_market_price": 28.6,
+        "regular_market_price": 28.53,
         "pre_market_price": null,
         "post_market_price": null,
         "prev_close": 28.37
       },
-      "kd_k": 14.6,
-      "kd_d": 20.38
-    },
-    {
-      "symbol": "00878.TW",
-      "name": "國泰永續高股息",
-      "current_price": 27.61,
-      "change_pct": 1.4,
-      "extra_data": {
-        "regular_market_price": 27.61,
-        "pre_market_price": null,
-        "post_market_price": null,
-        "prev_close": 27.23
-      },
-      "kd_k": 28.63,
-      "kd_d": 19.96
+      "kd_k": 13.99,
+      "kd_d": 20.17
     },
     {
       "symbol": "00895.TW",
       "name": "富邦未來車",
-      "current_price": 41.7,
-      "change_pct": 2.58,
+      "current_price": 41.65,
+      "change_pct": 2.46,
       "extra_data": {
-        "regular_market_price": 41.7,
+        "regular_market_price": 41.65,
         "pre_market_price": null,
         "post_market_price": null,
         "prev_close": 40.65
       },
-      "kd_k": 23.48,
-      "kd_d": 19.17
+      "kd_k": 23.12,
+      "kd_d": 19.05
     },
     {
       "symbol": "00909.TW",
       "name": "國泰數位支付服務",
-      "current_price": 27.38,
-      "change_pct": 2.28,
+      "current_price": 27.58,
+      "change_pct": 3.03,
       "extra_data": {
-        "regular_market_price": 27.38,
+        "regular_market_price": 27.58,
         "pre_market_price": null,
         "post_market_price": null,
         "prev_close": 26.77
       },
-      "kd_k": 17.92,
-      "kd_d": 16.36
+      "kd_k": 19.57,
+      "kd_d": 16.91
     },
     {
       "symbol": "00919.TW",
       "name": "群益台灣精選高息",
-      "current_price": 25.35,
-      "change_pct": 2.14,
+      "current_price": 25.57,
+      "change_pct": 3.02,
       "extra_data": {
-        "regular_market_price": 25.35,
+        "regular_market_price": 25.57,
         "pre_market_price": null,
         "post_market_price": null,
         "prev_close": 24.82
       },
-      "kd_k": 22.05,
-      "kd_d": 16.19
+      "kd_k": 23.87,
+      "kd_d": 16.8
     },
     {
       "symbol": "00926.TW",
       "name": "凱基全球菁英55",
-      "current_price": 24.04,
-      "change_pct": 1.95,
+      "current_price": 24.09,
+      "change_pct": 2.16,
       "extra_data": {
-        "regular_market_price": 24.04,
+        "regular_market_price": 24.09,
         "pre_market_price": null,
         "post_market_price": null,
         "prev_close": 23.58
       },
-      "kd_k": 17.12,
-      "kd_d": 16.0
+      "kd_k": 17.71,
+      "kd_d": 16.19
     },
     {
       "symbol": "00955.TWO",
       "name": "中信日本商社",
-      "current_price": 14.34,
-      "change_pct": 0.49,
+      "current_price": 14.35,
+      "change_pct": 0.56,
       "extra_data": {
-        "regular_market_price": 14.34,
+        "regular_market_price": 14.35,
         "pre_market_price": null,
         "post_market_price": null,
         "prev_close": 14.27
       },
-      "kd_k": 8.77,
-      "kd_d": 17.62
+      "kd_k": 8.94,
+      "kd_d": 17.67
     },
     {
       "symbol": "AAPL",
@@ -149,8 +121,8 @@
       "change_pct": -0.34,
       "extra_data": {
         "regular_market_price": 326.57,
-        "pre_market_price": null,
-        "post_market_price": 326.91,
+        "pre_market_price": 328.14,
+        "post_market_price": null,
         "prev_close": 327.68
       },
       "kd_k": 11.53,
@@ -163,8 +135,8 @@
       "change_pct": 0.0,
       "extra_data": {
         "regular_market_price": 422.29,
-        "pre_market_price": null,
-        "post_market_price": 424.5,
+        "pre_market_price": 430.25,
+        "post_market_price": null,
         "prev_close": 422.28
       },
       "kd_k": 6.85,
@@ -177,8 +149,8 @@
       "change_pct": 1.31,
       "extra_data": {
         "regular_market_price": 266.0,
-        "pre_market_price": null,
-        "post_market_price": 267.1552,
+        "pre_market_price": 271.94,
+        "post_market_price": null,
         "prev_close": 262.57
       },
       "kd_k": 18.02,
@@ -191,8 +163,8 @@
       "change_pct": 3.41,
       "extra_data": {
         "regular_market_price": 123.28,
-        "pre_market_price": null,
-        "post_market_price": 124.7804,
+        "pre_market_price": 129.66,
+        "post_market_price": null,
         "prev_close": 119.22
       },
       "kd_k": 11.46,
@@ -205,8 +177,8 @@
       "change_pct": 5.04,
       "extra_data": {
         "regular_market_price": 333.4,
-        "pre_market_price": null,
-        "post_market_price": 335.124,
+        "pre_market_price": 343.35,
+        "post_market_price": null,
         "prev_close": 317.41
       },
       "kd_k": 18.52,
@@ -220,7 +192,7 @@
       "extra_data": {
         "regular_market_price": 144.14,
         "pre_market_price": null,
-        "post_market_price": 144.14,
+        "post_market_price": null,
         "prev_close": 142.91
       },
       "kd_k": 14.99,
@@ -233,8 +205,8 @@
       "change_pct": 1.08,
       "extra_data": {
         "regular_market_price": 639.83,
-        "pre_market_price": null,
-        "post_market_price": 641.0,
+        "pre_market_price": 647.32,
+        "post_market_price": null,
         "prev_close": 633.02
       },
       "kd_k": 14.66,
@@ -247,8 +219,8 @@
       "change_pct": 1.1,
       "extra_data": {
         "regular_market_price": 696.15,
-        "pre_market_price": null,
-        "post_market_price": 697.31,
+        "pre_market_price": 704.405,
+        "post_market_price": null,
         "prev_close": 688.57
       },
       "kd_k": 14.61,
@@ -261,8 +233,8 @@
       "change_pct": 0.39,
       "extra_data": {
         "regular_market_price": 479.43,
-        "pre_market_price": null,
-        "post_market_price": 480.29,
+        "pre_market_price": 482.1,
+        "post_market_price": null,
         "prev_close": 477.56
       },
       "kd_k": 12.17,
@@ -275,8 +247,8 @@
       "change_pct": -0.29,
       "extra_data": {
         "regular_market_price": 24.03,
-        "pre_market_price": null,
-        "post_market_price": 24.2781,
+        "pre_market_price": 24.8,
+        "post_market_price": null,
         "prev_close": 24.1
       },
       "kd_k": 5.11,
@@ -289,8 +261,8 @@
       "change_pct": 2.67,
       "extra_data": {
         "regular_market_price": 55.72,
-        "pre_market_price": null,
-        "post_market_price": 56.4063,
+        "pre_market_price": 58.1784,
+        "post_market_price": null,
         "prev_close": 54.27
       },
       "kd_k": 16.6,
@@ -303,8 +275,8 @@
       "change_pct": 6.77,
       "extra_data": {
         "regular_market_price": 8.99,
-        "pre_market_price": null,
-        "post_market_price": 9.2201,
+        "pre_market_price": 9.9319,
+        "post_market_price": null,
         "prev_close": 8.42
       },
       "kd_k": 9.78,
@@ -317,8 +289,8 @@
       "change_pct": 9.9,
       "extra_data": {
         "regular_market_price": 35.29,
-        "pre_market_price": null,
-        "post_market_price": 36.16,
+        "pre_market_price": 37.49,
+        "post_market_price": null,
         "prev_close": 32.11
       },
       "kd_k": 12.46,
@@ -332,7 +304,7 @@
       "extra_data": {
         "regular_market_price": 159.265,
         "pre_market_price": null,
-        "post_market_price": 159.25,
+        "post_market_price": null,
         "prev_close": 152.13
       },
       "kd_k": 14.12,
@@ -345,8 +317,8 @@
       "change_pct": -0.15,
       "extra_data": {
         "regular_market_price": 40.71,
-        "pre_market_price": null,
-        "post_market_price": 41.5129,
+        "pre_market_price": 42.47,
+        "post_market_price": null,
         "prev_close": 40.77
       },
       "kd_k": 13.59,
@@ -359,8 +331,8 @@
       "change_pct": -2.69,
       "extra_data": {
         "regular_market_price": 156.77,
-        "pre_market_price": null,
-        "post_market_price": 156.751,
+        "pre_market_price": 157.88,
+        "post_market_price": null,
         "prev_close": 161.1
       },
       "kd_k": 10.09,
@@ -374,7 +346,7 @@
       "extra_data": {
         "regular_market_price": 3.3821,
         "pre_market_price": null,
-        "post_market_price": 3.3995,
+        "post_market_price": null,
         "prev_close": 3.59
       },
       "kd_k": 8.94,
@@ -387,8 +359,8 @@
       "change_pct": 1.59,
       "extra_data": {
         "regular_market_price": 201.28,
-        "pre_market_price": null,
-        "post_market_price": 200.8183,
+        "pre_market_price": 201.45,
+        "post_market_price": null,
         "prev_close": 198.12
       },
       "kd_k": 17.95,
@@ -402,7 +374,7 @@
       "extra_data": {
         "regular_market_price": 2.45,
         "pre_market_price": null,
-        "post_market_price": 2.44,
+        "post_market_price": null,
         "prev_close": 2.3837
       },
       "kd_k": 15.25,
@@ -415,8 +387,8 @@
       "change_pct": -1.61,
       "extra_data": {
         "regular_market_price": 8.54,
-        "pre_market_price": null,
-        "post_market_price": 8.6602,
+        "pre_market_price": 8.9596,
+        "post_market_price": null,
         "prev_close": 8.68
       },
       "kd_k": 19.15,
@@ -429,8 +401,8 @@
       "change_pct": 7.69,
       "extra_data": {
         "regular_market_price": 157.21,
-        "pre_market_price": null,
-        "post_market_price": 157.63,
+        "pre_market_price": 160.5,
+        "post_market_price": null,
         "prev_close": 145.98
       },
       "kd_k": 23.13,
@@ -443,8 +415,8 @@
       "change_pct": 15.34,
       "extra_data": {
         "regular_market_price": 12.03,
-        "pre_market_price": null,
-        "post_market_price": 12.13,
+        "pre_market_price": 12.4119,
+        "post_market_price": null,
         "prev_close": 10.43
       },
       "kd_k": 20.73,
