@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T08:17:01.335295",
+  "timestamp": "2026-12-18T14:14:31.996825",
   "date": "2026-12-18",
   "macro": {
     "us10y": {
@@ -7,17 +7,17 @@
       "change": 0.076
     },
     "dxy": {
-      "value": 106.03,
-      "change": -0.59
+      "value": 105.9,
+      "change": -0.15
     },
     "fear_greed": {
       "value": 20.38,
       "change": -3.39,
       "label": "VIX Index",
-      "timestamp": "2026-12-18T08:16:55.718497"
+      "timestamp": "2026-12-18T14:14:28.275052"
     },
     "btc": {
-      "value": 45357.0,
+      "value": 44833.0,
       "change_pct": 0
     }
   },
@@ -25,9 +25,9 @@
   "stocks_successful": 125,
   "stocks_failed": 0,
   "new_alerts": 0,
-  "overbought_count": 3,
-  "oversold_count": 13,
-  "normal_count": 109,
+  "overbought_count": 2,
+  "oversold_count": 8,
+  "normal_count": 115,
   "overbought_stocks": [
     {
       "symbol": "AVGO",
@@ -37,25 +37,11 @@
       "extra_data": {
         "regular_market_price": 389.05,
         "pre_market_price": null,
-        "post_market_price": 383.07,
+        "post_market_price": 383.9995,
         "prev_close": 360.68
       },
       "kd_k": 83.75,
       "kd_d": 72.89
-    },
-    {
-      "symbol": "MU",
-      "name": "Micron Technology Inc.",
-      "current_price": 859.81,
-      "change_pct": 7.24,
-      "extra_data": {
-        "regular_market_price": 859.81,
-        "pre_market_price": null,
-        "post_market_price": 797.9284,
-        "prev_close": 801.79
-      },
-      "kd_k": 81.42,
-      "kd_d": 72.05
     },
     {
       "symbol": "AVGX",
@@ -65,7 +51,7 @@
       "extra_data": {
         "regular_market_price": 40.76,
         "pre_market_price": null,
-        "post_market_price": 39.4307,
+        "post_market_price": 39.24,
         "prev_close": 35.0
       },
       "kd_k": 82.04,
@@ -74,88 +60,18 @@
   ],
   "oversold_stocks": [
     {
-      "symbol": "00852L.TW",
-      "name": "國泰美國道瓊正2",
-      "current_price": 28.53,
-      "change_pct": 0.56,
-      "extra_data": {
-        "regular_market_price": 28.53,
-        "pre_market_price": null,
-        "post_market_price": null,
-        "prev_close": 28.37
-      },
-      "kd_k": 13.99,
-      "kd_d": 20.17
-    },
-    {
-      "symbol": "00895.TW",
-      "name": "富邦未來車",
-      "current_price": 41.65,
-      "change_pct": 2.46,
-      "extra_data": {
-        "regular_market_price": 41.65,
-        "pre_market_price": null,
-        "post_market_price": null,
-        "prev_close": 40.65
-      },
-      "kd_k": 23.12,
-      "kd_d": 19.05
-    },
-    {
-      "symbol": "00909.TW",
-      "name": "國泰數位支付服務",
-      "current_price": 27.58,
-      "change_pct": 3.03,
-      "extra_data": {
-        "regular_market_price": 27.58,
-        "pre_market_price": null,
-        "post_market_price": null,
-        "prev_close": 26.77
-      },
-      "kd_k": 19.57,
-      "kd_d": 16.91
-    },
-    {
-      "symbol": "00919.TW",
-      "name": "群益台灣精選高息",
-      "current_price": 25.57,
-      "change_pct": 3.02,
-      "extra_data": {
-        "regular_market_price": 25.57,
-        "pre_market_price": null,
-        "post_market_price": null,
-        "prev_close": 24.82
-      },
-      "kd_k": 23.87,
-      "kd_d": 16.8
-    },
-    {
-      "symbol": "00926.TW",
-      "name": "凱基全球菁英55",
-      "current_price": 24.09,
-      "change_pct": 2.16,
-      "extra_data": {
-        "regular_market_price": 24.09,
-        "pre_market_price": null,
-        "post_market_price": null,
-        "prev_close": 23.58
-      },
-      "kd_k": 17.71,
-      "kd_d": 16.19
-    },
-    {
       "symbol": "00955.TWO",
       "name": "中信日本商社",
-      "current_price": 14.35,
-      "change_pct": 0.56,
+      "current_price": 14.62,
+      "change_pct": 1.88,
       "extra_data": {
-        "regular_market_price": 14.35,
+        "regular_market_price": 14.62,
         "pre_market_price": null,
         "post_market_price": null,
-        "prev_close": 14.27
+        "prev_close": 14.35
       },
-      "kd_k": 8.94,
-      "kd_d": 17.67
+      "kd_k": 13.72,
+      "kd_d": 16.36
     },
     {
       "symbol": "AAPL",
@@ -165,7 +81,7 @@
       "extra_data": {
         "regular_market_price": 328.73,
         "pre_market_price": null,
-        "post_market_price": 329.29,
+        "post_market_price": 329.6835,
         "prev_close": 326.57
       },
       "kd_k": 13.54,
@@ -179,7 +95,7 @@
       "extra_data": {
         "regular_market_price": 439.2,
         "pre_market_price": null,
-        "post_market_price": 439.55,
+        "post_market_price": 439.3165,
         "prev_close": 422.29
       },
       "kd_k": 16.14,
@@ -193,7 +109,7 @@
       "extra_data": {
         "regular_market_price": 26.03,
         "pre_market_price": null,
-        "post_market_price": 26.27,
+        "post_market_price": 26.0147,
         "prev_close": 24.03
       },
       "kd_k": 13.93,
@@ -207,11 +123,11 @@
       "extra_data": {
         "regular_market_price": 159.24,
         "pre_market_price": null,
-        "post_market_price": 159.398,
+        "post_market_price": 159.52,
         "prev_close": 156.33
       },
-      "kd_k": 12.5,
-      "kd_d": 15.47
+      "kd_k": 12.81,
+      "kd_d": 15.53
     },
     {
       "symbol": "CRMG",
@@ -221,7 +137,7 @@
       "extra_data": {
         "regular_market_price": 3.51,
         "pre_market_price": null,
-        "post_market_price": 3.5299,
+        "post_market_price": 3.5107,
         "prev_close": 3.381
       },
       "kd_k": 11.55,
@@ -235,7 +151,7 @@
       "extra_data": {
         "regular_market_price": 202.45,
         "pre_market_price": null,
-        "post_market_price": 201.9707,
+        "post_market_price": 201.8921,
         "prev_close": 201.28
       },
       "kd_k": 19.75,
