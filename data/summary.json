@@ -1,33 +1,33 @@
 {
-  "timestamp": "2026-12-21T14:53:56.622722",
-  "date": "2026-12-21",
+  "timestamp": "2026-12-22T00:39:01.200168",
+  "date": "2026-12-22",
   "macro": {
     "us10y": {
-      "value": 4.979,
-      "change": 0.008
+      "value": 5.011,
+      "change": 0.032
     },
     "dxy": {
-      "value": 106.31,
+      "value": 106.15,
       "change": 0.0
     },
     "fear_greed": {
-      "value": 17.39,
-      "change": -2.99,
+      "value": 17.49,
+      "change": 0.1,
       "label": "VIX Index",
-      "timestamp": "2026-12-21T14:53:53.050793"
+      "timestamp": "2026-12-22T00:38:56.806486"
     },
     "btc": {
-      "value": 45811.0,
-      "change_pct": 0
+      "value": 45092.0,
+      "change_pct": -2.83
     }
   },
   "stocks_processed": 125,
   "stocks_successful": 125,
   "stocks_failed": 0,
-  "new_alerts": 2,
-  "overbought_count": 7,
-  "oversold_count": 5,
-  "normal_count": 113,
+  "new_alerts": 10,
+  "overbought_count": 8,
+  "oversold_count": 2,
+  "normal_count": 115,
   "overbought_stocks": [
     {
       "symbol": "00757.TW",
@@ -60,144 +60,116 @@
     {
       "symbol": "META",
       "name": "Meta Platforms Inc.",
-      "current_price": 712.46,
-      "change_pct": 1.23,
+      "current_price": 730.605,
+      "change_pct": 2.55,
       "extra_data": {
-        "regular_market_price": 712.46,
+        "regular_market_price": 730.605,
         "pre_market_price": null,
-        "post_market_price": 714.99,
-        "prev_close": 703.8
+        "post_market_price": null,
+        "prev_close": 712.46
       },
-      "kd_k": 81.86,
-      "kd_d": 75.05
+      "kd_k": 86.09,
+      "kd_d": 78.73
     },
     {
       "symbol": "AVGO",
       "name": "Broadcom Inc.",
-      "current_price": 391.05,
-      "change_pct": 0.51,
+      "current_price": 392.6,
+      "change_pct": 0.58,
       "extra_data": {
-        "regular_market_price": 391.05,
+        "regular_market_price": 392.6,
         "pre_market_price": null,
-        "post_market_price": 391.7,
-        "prev_close": 389.05
+        "post_market_price": null,
+        "prev_close": 390.33
       },
-      "kd_k": 87.7,
-      "kd_d": 77.82
+      "kd_k": 88.2,
+      "kd_d": 81.28
     },
     {
       "symbol": "FBL",
       "name": "GraniteShares 2x Long META Daily ETF",
-      "current_price": 28.88,
-      "change_pct": 2.45,
+      "current_price": 30.31,
+      "change_pct": 4.95,
       "extra_data": {
-        "regular_market_price": 28.88,
+        "regular_market_price": 30.31,
         "pre_market_price": null,
-        "post_market_price": 29.0,
-        "prev_close": 28.19
+        "post_market_price": null,
+        "prev_close": 28.88
       },
-      "kd_k": 80.98,
-      "kd_d": 73.45
+      "kd_k": 85.52,
+      "kd_d": 77.48
     },
     {
       "symbol": "AVGX",
       "name": "Defiance Daily Target 2X Long AVGO ETF",
-      "current_price": 41.1,
-      "change_pct": 0.83,
+      "current_price": 41.58,
+      "change_pct": 1.04,
       "extra_data": {
-        "regular_market_price": 41.1,
+        "regular_market_price": 41.58,
         "pre_market_price": null,
-        "post_market_price": 40.5,
-        "prev_close": 40.76
+        "post_market_price": null,
+        "prev_close": 41.15
       },
-      "kd_k": 86.51,
-      "kd_d": 75.47
+      "kd_k": 87.06,
+      "kd_d": 79.33
     },
     {
       "symbol": "ORCL",
       "name": "Oracle Corporation",
-      "current_price": 120.46,
-      "change_pct": 0.37,
+      "current_price": 121.34,
+      "change_pct": 0.73,
       "extra_data": {
-        "regular_market_price": 120.46,
+        "regular_market_price": 121.34,
         "pre_market_price": null,
-        "post_market_price": 120.962,
-        "prev_close": 120.01
+        "post_market_price": null,
+        "prev_close": 120.46
       },
-      "kd_k": 80.8,
-      "kd_d": 62.49
+      "kd_k": 82.13,
+      "kd_d": 69.04
+    },
+    {
+      "symbol": "ORCX",
+      "name": "Defiance Daily Target 2X Long ORCL ETF",
+      "current_price": 12.33,
+      "change_pct": 1.23,
+      "extra_data": {
+        "regular_market_price": 12.33,
+        "pre_market_price": null,
+        "post_market_price": null,
+        "prev_close": 12.18
+      },
+      "kd_k": 80.21,
+      "kd_d": 66.47
     }
   ],
   "oversold_stocks": [
     {
-      "symbol": "MSFT",
-      "name": "Microsoft Corp.",
-      "current_price": 452.15,
-      "change_pct": 2.95,
-      "extra_data": {
-        "regular_market_price": 452.15,
-        "pre_market_price": null,
-        "post_market_price": 454.4187,
-        "prev_close": 439.2
-      },
-      "kd_k": 29.62,
-      "kd_d": 18.29
-    },
-    {
-      "symbol": "MSFU",
-      "name": "Direxion Daily MSFT Bull 2X Shares",
-      "current_price": 27.56,
-      "change_pct": 5.88,
-      "extra_data": {
-        "regular_market_price": 27.56,
-        "pre_market_price": null,
-        "post_market_price": 27.76,
-        "prev_close": 26.03
-      },
-      "kd_k": 26.62,
-      "kd_d": 15.51
-    },
-    {
       "symbol": "CRM",
       "name": "Salesforce, Inc.",
-      "current_price": 157.66,
-      "change_pct": -0.99,
+      "current_price": 157.37,
+      "change_pct": -0.18,
       "extra_data": {
-        "regular_market_price": 157.66,
+        "regular_market_price": 157.37,
         "pre_market_price": null,
-        "post_market_price": 158.25,
-        "prev_close": 159.24
+        "post_market_price": null,
+        "prev_close": 157.66
       },
-      "kd_k": 13.09,
-      "kd_d": 14.72
+      "kd_k": 13.59,
+      "kd_d": 14.34
     },
     {
       "symbol": "CRMG",
       "name": "Leverage Shares 2X Long CRM Daily ETF",
-      "current_price": 3.44,
-      "change_pct": -1.99,
+      "current_price": 3.43,
+      "change_pct": -0.29,
       "extra_data": {
-        "regular_market_price": 3.44,
+        "regular_market_price": 3.43,
         "pre_market_price": null,
-        "post_market_price": 3.4038,
-        "prev_close": 3.51
+        "post_market_price": null,
+        "prev_close": 3.44
       },
-      "kd_k": 11.83,
-      "kd_d": 13.22
-    },
-    {
-      "symbol": "ADBG",
-      "name": "Leverage Shares 2X Long ADBE Daily ETF",
-      "current_price": 2.55,
-      "change_pct": 2.82,
-      "extra_data": {
-        "regular_market_price": 2.55,
-        "pre_market_price": null,
-        "post_market_price": 2.5401,
-        "prev_close": 2.48
-      },
-      "kd_k": 22.82,
-      "kd_d": 18.9
+      "kd_k": 12.43,
+      "kd_d": 12.96
     }
   ],
   "errors": []
