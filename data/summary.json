@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-21T08:12:32.917059",
+  "timestamp": "2026-12-21T14:53:56.622722",
   "date": "2026-12-21",
   "macro": {
     "us10y": {
@@ -7,28 +7,56 @@
       "change": 0.008
     },
     "dxy": {
-      "value": 106.32,
-      "change": 0.03
+      "value": 106.31,
+      "change": 0.0
     },
     "fear_greed": {
       "value": 17.39,
       "change": -2.99,
       "label": "VIX Index",
-      "timestamp": "2026-12-21T08:12:29.322828"
+      "timestamp": "2026-12-21T14:53:53.050793"
     },
     "btc": {
-      "value": 46268.0,
+      "value": 45811.0,
       "change_pct": 0
     }
   },
   "stocks_processed": 125,
   "stocks_successful": 125,
   "stocks_failed": 0,
-  "new_alerts": 0,
-  "overbought_count": 5,
-  "oversold_count": 6,
-  "normal_count": 114,
+  "new_alerts": 2,
+  "overbought_count": 7,
+  "oversold_count": 5,
+  "normal_count": 113,
   "overbought_stocks": [
+    {
+      "symbol": "00757.TW",
+      "name": "統一FANG+",
+      "current_price": 137.65,
+      "change_pct": 3.19,
+      "extra_data": {
+        "regular_market_price": 137.65,
+        "pre_market_price": null,
+        "post_market_price": null,
+        "prev_close": 133.4
+      },
+      "kd_k": 80.38,
+      "kd_d": 63.14
+    },
+    {
+      "symbol": "009819.TW",
+      "name": "中信數據及電力",
+      "current_price": 9.68,
+      "change_pct": 2.0,
+      "extra_data": {
+        "regular_market_price": 9.68,
+        "pre_market_price": null,
+        "post_market_price": null,
+        "prev_close": 9.49
+      },
+      "kd_k": 81.53,
+      "kd_d": 63.35
+    },
     {
       "symbol": "META",
       "name": "Meta Platforms Inc.",
@@ -101,20 +129,6 @@
     }
   ],
   "oversold_stocks": [
-    {
-      "symbol": "00955.TWO",
-      "name": "中信日本商社",
-      "current_price": 14.62,
-      "change_pct": 1.88,
-      "extra_data": {
-        "regular_market_price": 14.62,
-        "pre_market_price": null,
-        "post_market_price": null,
-        "prev_close": 14.35
-      },
-      "kd_k": 13.72,
-      "kd_d": 16.36
-    },
     {
       "symbol": "MSFT",
       "name": "Microsoft Corp.",
