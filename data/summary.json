@@ -1,61 +1,47 @@
 {
-  "timestamp": "2026-12-22T13:36:08.769946",
+  "timestamp": "2026-12-22T21:30:50.068620",
   "date": "2026-12-22",
   "macro": {
     "us10y": {
       "value": 5.01,
-      "change": 0.031
+      "change": 0.0
     },
     "dxy": {
-      "value": 106.27,
-      "change": 0.11
+      "value": 106.11,
+      "change": -0.05
     },
     "fear_greed": {
-      "value": 17.0,
-      "change": -0.39,
+      "value": 18.14,
+      "change": 1.14,
       "label": "VIX Index",
-      "timestamp": "2026-12-22T13:36:04.378842"
+      "timestamp": "2026-12-22T21:30:46.544741"
     },
     "btc": {
-      "value": 44820.0,
-      "change_pct": 0
+      "value": 45167.0,
+      "change_pct": 0.41
     }
   },
   "stocks_processed": 125,
   "stocks_successful": 125,
   "stocks_failed": 0,
-  "new_alerts": 5,
-  "overbought_count": 12,
+  "new_alerts": 0,
+  "overbought_count": 11,
   "oversold_count": 4,
-  "normal_count": 109,
+  "normal_count": 110,
   "overbought_stocks": [
-    {
-      "symbol": "00662.TW",
-      "name": "富邦NASDAQ",
-      "current_price": 23.59,
-      "change_pct": -0.42,
-      "extra_data": {
-        "regular_market_price": 23.59,
-        "pre_market_price": null,
-        "post_market_price": null,
-        "prev_close": 23.69
-      },
-      "kd_k": 80.08,
-      "kd_d": 62.14
-    },
     {
       "symbol": "00757.TW",
       "name": "統一FANG+",
-      "current_price": 138.1,
-      "change_pct": 0.33,
+      "current_price": 137.9,
+      "change_pct": 0.18,
       "extra_data": {
-        "regular_market_price": 138.1,
+        "regular_market_price": 137.9,
         "pre_market_price": null,
         "post_market_price": null,
         "prev_close": 137.65
       },
-      "kd_k": 85.39,
-      "kd_d": 70.55
+      "kd_k": 84.91,
+      "kd_d": 70.4
     },
     {
       "symbol": "00770.TW",
@@ -74,30 +60,30 @@
     {
       "symbol": "009800.TW",
       "name": "中信NASDAQ",
-      "current_price": 12.83,
-      "change_pct": -0.16,
+      "current_price": 12.81,
+      "change_pct": -0.31,
       "extra_data": {
-        "regular_market_price": 12.83,
+        "regular_market_price": 12.81,
         "pre_market_price": null,
         "post_market_price": null,
         "prev_close": 12.85
       },
-      "kd_k": 81.13,
-      "kd_d": 62.8
+      "kd_k": 80.51,
+      "kd_d": 62.59
     },
     {
       "symbol": "009819.TW",
       "name": "中信數據及電力",
-      "current_price": 9.7,
-      "change_pct": 0.21,
+      "current_price": 9.69,
+      "change_pct": 0.1,
       "extra_data": {
-        "regular_market_price": 9.7,
+        "regular_market_price": 9.69,
         "pre_market_price": null,
         "post_market_price": null,
         "prev_close": 9.68
       },
-      "kd_k": 85.54,
-      "kd_d": 70.75
+      "kd_k": 85.27,
+      "kd_d": 70.66
     },
     {
       "symbol": "META",
@@ -106,8 +92,8 @@
       "change_pct": 1.41,
       "extra_data": {
         "regular_market_price": 722.49,
-        "pre_market_price": null,
-        "post_market_price": 723.34,
+        "pre_market_price": 722.69,
+        "post_market_price": null,
         "prev_close": 712.46
       },
       "kd_k": 83.29,
@@ -120,8 +106,8 @@
       "change_pct": 2.42,
       "extra_data": {
         "regular_market_price": 399.79,
-        "pre_market_price": null,
-        "post_market_price": 396.0,
+        "pre_market_price": 383.08,
+        "post_market_price": null,
         "prev_close": 390.33
       },
       "kd_k": 90.65,
@@ -134,8 +120,8 @@
       "change_pct": 2.56,
       "extra_data": {
         "regular_market_price": 29.62,
-        "pre_market_price": null,
-        "post_market_price": 29.84,
+        "pre_market_price": 29.58,
+        "post_market_price": null,
         "prev_close": 28.88
       },
       "kd_k": 82.35,
@@ -148,8 +134,8 @@
       "change_pct": 4.63,
       "extra_data": {
         "regular_market_price": 43.055,
-        "pre_market_price": null,
-        "post_market_price": 42.4,
+        "pre_market_price": 39.5585,
+        "post_market_price": null,
         "prev_close": 41.15
       },
       "kd_k": 89.72,
@@ -162,8 +148,8 @@
       "change_pct": 0.43,
       "extra_data": {
         "regular_market_price": 120.98,
-        "pre_market_price": null,
-        "post_market_price": 120.83,
+        "pre_market_price": 117.7507,
+        "post_market_price": null,
         "prev_close": 120.46
       },
       "kd_k": 81.74,
@@ -176,8 +162,8 @@
       "change_pct": 1.0,
       "extra_data": {
         "regular_market_price": 197.2,
-        "pre_market_price": null,
-        "post_market_price": 195.3,
+        "pre_market_price": 184.38,
+        "post_market_price": null,
         "prev_close": 195.25
       },
       "kd_k": 81.55,
@@ -190,8 +176,8 @@
       "change_pct": 2.04,
       "extra_data": {
         "regular_market_price": 7.51,
-        "pre_market_price": null,
-        "post_market_price": 7.371,
+        "pre_market_price": 6.54,
+        "post_market_price": null,
         "prev_close": 7.36
       },
       "kd_k": 80.75,
@@ -202,16 +188,16 @@
     {
       "symbol": "00635U.TW",
       "name": "期元大S&P黃金",
-      "current_price": 36.78,
-      "change_pct": -1.76,
+      "current_price": 36.84,
+      "change_pct": -1.6,
       "extra_data": {
-        "regular_market_price": 36.78,
+        "regular_market_price": 36.84,
         "pre_market_price": null,
         "post_market_price": null,
         "prev_close": 37.44
       },
-      "kd_k": 17.47,
-      "kd_d": 31.75
+      "kd_k": 18.39,
+      "kd_d": 32.05
     },
     {
       "symbol": "00708L.TW",
@@ -234,8 +220,8 @@
       "change_pct": -1.47,
       "extra_data": {
         "regular_market_price": 155.35,
-        "pre_market_price": null,
-        "post_market_price": 155.6349,
+        "pre_market_price": 155.8228,
+        "post_market_price": null,
         "prev_close": 157.66
       },
       "kd_k": 11.29,
@@ -248,8 +234,8 @@
       "change_pct": -3.05,
       "extra_data": {
         "regular_market_price": 3.335,
-        "pre_market_price": null,
-        "post_market_price": 3.34,
+        "pre_market_price": 3.34,
+        "post_market_price": null,
         "prev_close": 3.44
       },
       "kd_k": 10.1,
