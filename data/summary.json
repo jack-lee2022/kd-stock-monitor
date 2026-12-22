@@ -1,33 +1,33 @@
 {
-  "timestamp": "2026-12-22T21:30:50.068620",
-  "date": "2026-12-22",
+  "timestamp": "2026-12-23T04:13:39.651960",
+  "date": "2026-12-23",
   "macro": {
     "us10y": {
-      "value": 5.01,
-      "change": 0.0
+      "value": 5.011,
+      "change": 0.001
     },
     "dxy": {
-      "value": 106.11,
-      "change": -0.05
+      "value": 106.12,
+      "change": -0.04
     },
     "fear_greed": {
-      "value": 18.14,
-      "change": 1.14,
+      "value": 17.61,
+      "change": 0.61,
       "label": "VIX Index",
-      "timestamp": "2026-12-22T21:30:46.544741"
+      "timestamp": "2026-12-23T04:13:35.321961"
     },
     "btc": {
-      "value": 45167.0,
-      "change_pct": 0.41
+      "value": 45436.0,
+      "change_pct": 1.0
     }
   },
   "stocks_processed": 125,
   "stocks_successful": 125,
   "stocks_failed": 0,
-  "new_alerts": 0,
-  "overbought_count": 11,
+  "new_alerts": 14,
+  "overbought_count": 10,
   "oversold_count": 4,
-  "normal_count": 110,
+  "normal_count": 111,
   "overbought_stocks": [
     {
       "symbol": "00757.TW",
@@ -86,102 +86,88 @@
       "kd_d": 70.66
     },
     {
+      "symbol": "AMZN",
+      "name": "Amazon.com Inc.",
+      "current_price": 271.88,
+      "change_pct": 0.84,
+      "extra_data": {
+        "regular_market_price": 271.88,
+        "pre_market_price": null,
+        "post_market_price": null,
+        "prev_close": 269.62
+      },
+      "kd_k": 81.41,
+      "kd_d": 63.39
+    },
+    {
       "symbol": "META",
       "name": "Meta Platforms Inc.",
-      "current_price": 722.49,
-      "change_pct": 1.41,
+      "current_price": 731.66,
+      "change_pct": 1.27,
       "extra_data": {
-        "regular_market_price": 722.49,
-        "pre_market_price": 722.69,
+        "regular_market_price": 731.66,
+        "pre_market_price": null,
         "post_market_price": null,
-        "prev_close": 712.46
+        "prev_close": 722.49
       },
-      "kd_k": 83.29,
-      "kd_d": 77.8
+      "kd_k": 87.36,
+      "kd_d": 80.98
     },
     {
       "symbol": "AVGO",
       "name": "Broadcom Inc.",
-      "current_price": 399.79,
-      "change_pct": 2.42,
+      "current_price": 387.64,
+      "change_pct": -3.04,
       "extra_data": {
-        "regular_market_price": 399.79,
-        "pre_market_price": 383.08,
+        "regular_market_price": 387.64,
+        "pre_market_price": null,
         "post_market_price": null,
-        "prev_close": 390.33
+        "prev_close": 399.79
       },
-      "kd_k": 90.65,
-      "kd_d": 82.05
+      "kd_k": 87.44,
+      "kd_d": 83.85
+    },
+    {
+      "symbol": "AMZU",
+      "name": "Direxion Daily AMZN Bull 2X Shares",
+      "current_price": 38.11,
+      "change_pct": 1.71,
+      "extra_data": {
+        "regular_market_price": 38.11,
+        "pre_market_price": null,
+        "post_market_price": null,
+        "prev_close": 37.47
+      },
+      "kd_k": 80.81,
+      "kd_d": 62.05
     },
     {
       "symbol": "FBL",
       "name": "GraniteShares 2x Long META Daily ETF",
-      "current_price": 29.62,
-      "change_pct": 2.56,
+      "current_price": 30.435,
+      "change_pct": 2.75,
       "extra_data": {
-        "regular_market_price": 29.62,
-        "pre_market_price": 29.58,
+        "regular_market_price": 30.435,
+        "pre_market_price": null,
         "post_market_price": null,
-        "prev_close": 28.88
+        "prev_close": 29.62
       },
-      "kd_k": 82.35,
-      "kd_d": 76.42
+      "kd_k": 86.91,
+      "kd_d": 79.92
     },
     {
       "symbol": "AVGX",
       "name": "Defiance Daily Target 2X Long AVGO ETF",
-      "current_price": 43.055,
-      "change_pct": 4.63,
+      "current_price": 40.4956,
+      "change_pct": -5.94,
       "extra_data": {
-        "regular_market_price": 43.055,
-        "pre_market_price": 39.5585,
+        "regular_market_price": 40.4956,
+        "pre_market_price": null,
         "post_market_price": null,
-        "prev_close": 41.15
+        "prev_close": 43.055
       },
-      "kd_k": 89.72,
-      "kd_d": 80.22
-    },
-    {
-      "symbol": "ORCL",
-      "name": "Oracle Corporation",
-      "current_price": 120.98,
-      "change_pct": 0.43,
-      "extra_data": {
-        "regular_market_price": 120.98,
-        "pre_market_price": 117.7507,
-        "post_market_price": null,
-        "prev_close": 120.46
-      },
-      "kd_k": 81.74,
-      "kd_d": 68.91
-    },
-    {
-      "symbol": "ARM",
-      "name": "Arm Holdings plc",
-      "current_price": 197.2,
-      "change_pct": 1.0,
-      "extra_data": {
-        "regular_market_price": 197.2,
-        "pre_market_price": 184.38,
-        "post_market_price": null,
-        "prev_close": 195.25
-      },
-      "kd_k": 81.55,
-      "kd_d": 62.61
-    },
-    {
-      "symbol": "ARMG",
-      "name": "Leverage Shares 2X Long ARM Daily ETF",
-      "current_price": 7.51,
-      "change_pct": 2.04,
-      "extra_data": {
-        "regular_market_price": 7.51,
-        "pre_market_price": 6.54,
-        "post_market_price": null,
-        "prev_close": 7.36
-      },
-      "kd_k": 80.75,
-      "kd_d": 60.73
+      "kd_k": 86.1,
+      "kd_d": 82.18
     }
   ],
   "oversold_stocks": [
@@ -216,30 +202,30 @@
     {
       "symbol": "CRM",
       "name": "Salesforce, Inc.",
-      "current_price": 155.35,
-      "change_pct": -1.47,
+      "current_price": 154.32,
+      "change_pct": -0.66,
       "extra_data": {
-        "regular_market_price": 155.35,
-        "pre_market_price": 155.8228,
+        "regular_market_price": 154.32,
+        "pre_market_price": null,
         "post_market_price": null,
-        "prev_close": 157.66
+        "prev_close": 155.35
       },
-      "kd_k": 11.29,
-      "kd_d": 13.58
+      "kd_k": 10.04,
+      "kd_d": 12.4
     },
     {
       "symbol": "CRMG",
       "name": "Leverage Shares 2X Long CRM Daily ETF",
-      "current_price": 3.335,
-      "change_pct": -3.05,
+      "current_price": 3.29,
+      "change_pct": -1.2,
       "extra_data": {
-        "regular_market_price": 3.335,
-        "pre_market_price": 3.34,
+        "regular_market_price": 3.29,
+        "pre_market_price": null,
         "post_market_price": null,
-        "prev_close": 3.44
+        "prev_close": 3.33
       },
-      "kd_k": 10.1,
-      "kd_d": 12.18
+      "kd_k": 9.1,
+      "kd_d": 11.15
     }
   ],
   "errors": []
