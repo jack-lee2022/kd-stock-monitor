@@ -1,89 +1,117 @@
 {
-  "timestamp": "2026-12-23T09:02:10.151921",
+  "timestamp": "2026-12-23T16:21:13.717798",
   "date": "2026-12-23",
   "macro": {
     "us10y": {
-      "value": 5.011,
-      "change": 0.001
+      "value": 5.01,
+      "change": 0.0
     },
     "dxy": {
-      "value": 106.1,
-      "change": -0.06
+      "value": 106.36,
+      "change": 0.0
     },
     "fear_greed": {
       "value": 17.35,
-      "change": 0.35,
+      "change": 0.0,
       "label": "VIX Index",
-      "timestamp": "2026-12-23T09:02:06.328492"
+      "timestamp": "2026-12-23T16:21:09.900149"
     },
     "btc": {
-      "value": 47460.0,
-      "change_pct": 0
+      "value": 47235.0,
+      "change_pct": -1.56
     }
   },
   "stocks_processed": 125,
   "stocks_successful": 125,
   "stocks_failed": 0,
-  "new_alerts": 2,
-  "overbought_count": 12,
-  "oversold_count": 4,
-  "normal_count": 109,
+  "new_alerts": 4,
+  "overbought_count": 14,
+  "oversold_count": 6,
+  "normal_count": 105,
   "overbought_stocks": [
     {
       "symbol": "00757.TW",
       "name": "統一FANG+",
-      "current_price": 137.9,
-      "change_pct": 0.18,
+      "current_price": 136.7,
+      "change_pct": -0.87,
       "extra_data": {
-        "regular_market_price": 137.9,
+        "regular_market_price": 136.7,
         "pre_market_price": null,
         "post_market_price": null,
-        "prev_close": 137.65
+        "prev_close": 137.9
       },
-      "kd_k": 84.91,
-      "kd_d": 70.4
+      "kd_k": 85.1,
+      "kd_d": 75.3
     },
     {
       "symbol": "00770.TW",
       "name": "國泰北美科技",
-      "current_price": 59.85,
-      "change_pct": -0.58,
+      "current_price": 58.9,
+      "change_pct": -1.59,
       "extra_data": {
-        "regular_market_price": 59.85,
+        "regular_market_price": 58.9,
         "pre_market_price": null,
         "post_market_price": null,
-        "prev_close": 60.2
+        "prev_close": 59.85
       },
-      "kd_k": 82.41,
-      "kd_d": 65.99
+      "kd_k": 80.89,
+      "kd_d": 70.96
+    },
+    {
+      "symbol": "00858.TWO",
+      "name": "永豐美國500大",
+      "current_price": 35.47,
+      "change_pct": -0.42,
+      "extra_data": {
+        "regular_market_price": 35.47,
+        "pre_market_price": null,
+        "post_market_price": null,
+        "prev_close": 35.62
+      },
+      "kd_k": 80.57,
+      "kd_d": 62.85
+    },
+    {
+      "symbol": "00924.TW",
+      "name": "復華 S&P 500 成長",
+      "current_price": 31.49,
+      "change_pct": -1.1,
+      "extra_data": {
+        "regular_market_price": 31.49,
+        "pre_market_price": null,
+        "post_market_price": null,
+        "prev_close": 31.84
+      },
+      "kd_k": 80.26,
+      "kd_d": 65.92
     },
     {
       "symbol": "009800.TW",
       "name": "中信NASDAQ",
-      "current_price": 12.81,
-      "change_pct": -0.31,
+      "current_price": 12.64,
+      "change_pct": -1.33,
       "extra_data": {
-        "regular_market_price": 12.81,
+        "regular_market_price": 12.64,
         "pre_market_price": null,
         "post_market_price": null,
-        "prev_close": 12.85
+        "prev_close": 12.81
       },
-      "kd_k": 80.51,
-      "kd_d": 62.59
+      "kd_k": 80.22,
+      "kd_d": 68.46
     },
     {
       "symbol": "009819.TW",
       "name": "中信數據及電力",
-      "current_price": 9.69,
-      "change_pct": 0.1,
+      "current_price": 9.57,
+      "change_pct": -1.24,
       "extra_data": {
-        "regular_market_price": 9.69,
+        "regular_market_price": 9.57,
         "pre_market_price": null,
         "post_market_price": null,
-        "prev_close": 9.68
+        "prev_close": 9.69
       },
-      "kd_k": 85.27,
-      "kd_d": 70.66
+      "kd_k": 84.53,
+      "kd_d": 75.28
     },
     {
       "symbol": "AMZN",
@@ -202,30 +230,58 @@
     {
       "symbol": "00635U.TW",
       "name": "期元大S&P黃金",
-      "current_price": 36.84,
-      "change_pct": -1.6,
+      "current_price": 36.64,
+      "change_pct": -0.54,
       "extra_data": {
-        "regular_market_price": 36.84,
+        "regular_market_price": 36.64,
         "pre_market_price": null,
         "post_market_price": null,
-        "prev_close": 37.44
+        "prev_close": 36.84
       },
-      "kd_k": 18.39,
-      "kd_d": 32.05
+      "kd_k": 13.23,
+      "kd_d": 25.78
+    },
+    {
+      "symbol": "00653L.TW",
+      "name": "富邦印度正2",
+      "current_price": 50.25,
+      "change_pct": -0.89,
+      "extra_data": {
+        "regular_market_price": 50.25,
+        "pre_market_price": null,
+        "post_market_price": null,
+        "prev_close": 50.7
+      },
+      "kd_k": 14.51,
+      "kd_d": 25.84
     },
     {
       "symbol": "00708L.TW",
       "name": "期元大S&P黃金正2",
-      "current_price": 52.1,
-      "change_pct": -3.34,
+      "current_price": 51.6,
+      "change_pct": -0.96,
       "extra_data": {
-        "regular_market_price": 52.1,
+        "regular_market_price": 51.6,
         "pre_market_price": null,
         "post_market_price": null,
-        "prev_close": 53.9
+        "prev_close": 52.1
       },
-      "kd_k": 18.37,
-      "kd_d": 31.95
+      "kd_k": 12.92,
+      "kd_d": 25.61
+    },
+    {
+      "symbol": "00885.TW",
+      "name": "富邦越南",
+      "current_price": 16.57,
+      "change_pct": -0.42,
+      "extra_data": {
+        "regular_market_price": 16.57,
+        "pre_market_price": null,
+        "post_market_price": null,
+        "prev_close": 16.64
+      },
+      "kd_k": 17.05,
+      "kd_d": 30.7
     },
     {
       "symbol": "CRM",
