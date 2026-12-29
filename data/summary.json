@@ -1,33 +1,33 @@
 {
-  "timestamp": "2026-12-29T13:57:09.618449",
+  "timestamp": "2026-12-29T22:39:43.813452",
   "date": "2026-12-29",
   "macro": {
     "us10y": {
-      "value": 5.036,
-      "change": 0.008
+      "value": 5.064,
+      "change": 0.028
     },
     "dxy": {
-      "value": 106.45,
-      "change": 0.05
+      "value": 106.36,
+      "change": -0.04
     },
     "fear_greed": {
-      "value": 15.43,
-      "change": 0.0,
+      "value": 15.7,
+      "change": 0.27,
       "label": "VIX Index",
-      "timestamp": "2026-12-29T13:57:06.033326"
+      "timestamp": "2026-12-29T22:39:41.346931"
     },
     "btc": {
-      "value": 48983.0,
-      "change_pct": 0
+      "value": 48301.0,
+      "change_pct": -1.36
     }
   },
   "stocks_processed": 125,
   "stocks_successful": 125,
   "stocks_failed": 0,
-  "new_alerts": 8,
-  "overbought_count": 47,
+  "new_alerts": 1,
+  "overbought_count": 48,
   "oversold_count": 7,
-  "normal_count": 71,
+  "normal_count": 70,
   "overbought_stocks": [
     {
       "symbol": "00640L.TW",
@@ -396,296 +396,310 @@
     {
       "symbol": "MSFT",
       "name": "Microsoft Corp.",
-      "current_price": 463.73,
-      "change_pct": -0.62,
+      "current_price": 462.95,
+      "change_pct": -0.17,
       "extra_data": {
-        "regular_market_price": 463.73,
+        "regular_market_price": 462.95,
         "pre_market_price": null,
-        "post_market_price": 464.35,
-        "prev_close": 466.63
+        "post_market_price": null,
+        "prev_close": 463.73
       },
-      "kd_k": 83.61,
-      "kd_d": 66.75
+      "kd_k": 86.34,
+      "kd_d": 73.28
+    },
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA Corp.",
+      "current_price": 142.0,
+      "change_pct": 0.11,
+      "extra_data": {
+        "regular_market_price": 142.0,
+        "pre_market_price": null,
+        "post_market_price": null,
+        "prev_close": 141.85
+      },
+      "kd_k": 81.06,
+      "kd_d": 72.9
     },
     {
       "symbol": "AMZN",
       "name": "Amazon.com Inc.",
-      "current_price": 274.04,
-      "change_pct": -0.06,
+      "current_price": 274.1,
+      "change_pct": 0.02,
       "extra_data": {
-        "regular_market_price": 274.04,
+        "regular_market_price": 274.1,
         "pre_market_price": null,
-        "post_market_price": 273.9881,
-        "prev_close": 274.21
+        "post_market_price": null,
+        "prev_close": 274.04
       },
-      "kd_k": 91.69,
-      "kd_d": 82.38
+      "kd_k": 92.8,
+      "kd_d": 85.85
     },
     {
       "symbol": "META",
       "name": "Meta Platforms Inc.",
-      "current_price": 729.11,
-      "change_pct": -1.06,
+      "current_price": 724.875,
+      "change_pct": -0.58,
       "extra_data": {
-        "regular_market_price": 729.11,
+        "regular_market_price": 724.875,
         "pre_market_price": null,
-        "post_market_price": 727.68,
-        "prev_close": 736.89
+        "post_market_price": null,
+        "prev_close": 729.11
       },
-      "kd_k": 87.11,
-      "kd_d": 86.12
+      "kd_k": 83.48,
+      "kd_d": 85.24
     },
     {
       "symbol": "AVGO",
       "name": "Broadcom Inc.",
-      "current_price": 404.12,
-      "change_pct": 1.44,
+      "current_price": 403.725,
+      "change_pct": -0.1,
       "extra_data": {
-        "regular_market_price": 404.12,
+        "regular_market_price": 403.725,
         "pre_market_price": null,
-        "post_market_price": 404.9874,
-        "prev_close": 398.38
+        "post_market_price": null,
+        "prev_close": 404.12
       },
-      "kd_k": 93.6,
-      "kd_d": 89.69
+      "kd_k": 95.15,
+      "kd_d": 91.51
     },
     {
       "symbol": "NFLX",
       "name": "Netflix Inc.",
-      "current_price": 64.6,
-      "change_pct": -1.51,
+      "current_price": 64.3672,
+      "change_pct": -0.36,
       "extra_data": {
-        "regular_market_price": 64.6,
+        "regular_market_price": 64.3672,
         "pre_market_price": null,
-        "post_market_price": 64.58,
-        "prev_close": 65.59
+        "post_market_price": null,
+        "prev_close": 64.6
       },
-      "kd_k": 86.26,
-      "kd_d": 77.9
+      "kd_k": 84.47,
+      "kd_d": 80.09
     },
     {
       "symbol": "PLTR",
       "name": "Palantir Technologies Inc.",
-      "current_price": 206.82,
-      "change_pct": -0.64,
+      "current_price": 207.8099,
+      "change_pct": 0.48,
       "extra_data": {
-        "regular_market_price": 206.82,
+        "regular_market_price": 207.8099,
         "pre_market_price": null,
-        "post_market_price": 206.71,
-        "prev_close": 208.16
+        "post_market_price": null,
+        "prev_close": 206.82
       },
-      "kd_k": 87.39,
-      "kd_d": 82.16
+      "kd_k": 88.47,
+      "kd_d": 84.26
     },
     {
       "symbol": "CRWD",
       "name": "CrowdStrike Holdings Inc.",
-      "current_price": 259.28,
-      "change_pct": -0.14,
+      "current_price": 264.86,
+      "change_pct": 2.15,
       "extra_data": {
-        "regular_market_price": 259.28,
+        "regular_market_price": 264.86,
         "pre_market_price": null,
-        "post_market_price": 259.9,
-        "prev_close": 259.64
+        "post_market_price": null,
+        "prev_close": 259.28
       },
-      "kd_k": 82.75,
-      "kd_d": 70.93
+      "kd_k": 87.3,
+      "kd_d": 76.38
     },
     {
       "symbol": "VT",
       "name": "Vanguard Total World Stock ETF",
-      "current_price": 150.49,
-      "change_pct": -0.28,
+      "current_price": 150.5175,
+      "change_pct": 0.0,
       "extra_data": {
-        "regular_market_price": 150.49,
+        "regular_market_price": 150.5175,
         "pre_market_price": null,
-        "post_market_price": 150.249,
-        "prev_close": 150.92
+        "post_market_price": null,
+        "prev_close": 150.51
       },
-      "kd_k": 86.52,
-      "kd_d": 73.09
+      "kd_k": 88.74,
+      "kd_d": 78.31
     },
     {
       "symbol": "VOO",
       "name": "Vanguard S&P 500 ETF",
-      "current_price": 679.22,
-      "change_pct": -0.21,
+      "current_price": 678.91,
+      "change_pct": -0.05,
       "extra_data": {
-        "regular_market_price": 679.22,
+        "regular_market_price": 678.91,
         "pre_market_price": null,
-        "post_market_price": 678.819,
-        "prev_close": 680.68
+        "post_market_price": null,
+        "prev_close": 679.23
       },
-      "kd_k": 91.63,
-      "kd_d": 79.66
+      "kd_k": 93.15,
+      "kd_d": 84.16
     },
     {
       "symbol": "SPY",
       "name": "SPDR S&P 500 ETF Trust",
-      "current_price": 738.58,
-      "change_pct": -0.22,
+      "current_price": 738.4199,
+      "change_pct": -0.03,
       "extra_data": {
-        "regular_market_price": 738.58,
+        "regular_market_price": 738.4199,
         "pre_market_price": null,
-        "post_market_price": 738.27,
-        "prev_close": 740.23
+        "post_market_price": null,
+        "prev_close": 738.64
       },
-      "kd_k": 91.51,
-      "kd_d": 79.61
+      "kd_k": 93.1,
+      "kd_d": 84.11
     },
     {
       "symbol": "QQQ",
       "name": "Invesco QQQ Trust",
-      "current_price": 678.67,
-      "change_pct": -0.32,
+      "current_price": 678.8795,
+      "change_pct": 0.03,
       "extra_data": {
-        "regular_market_price": 678.67,
+        "regular_market_price": 678.8795,
         "pre_market_price": null,
-        "post_market_price": 678.86,
-        "prev_close": 680.84
+        "post_market_price": null,
+        "prev_close": 678.67
       },
-      "kd_k": 87.83,
-      "kd_d": 78.58
+      "kd_k": 89.18,
+      "kd_d": 82.11
     },
     {
       "symbol": "DIA",
       "name": "SPDR Dow Jones Industrial Average ETF",
-      "current_price": 504.08,
-      "change_pct": -0.09,
+      "current_price": 504.07,
+      "change_pct": 0.0,
       "extra_data": {
-        "regular_market_price": 504.08,
+        "regular_market_price": 504.07,
         "pre_market_price": null,
-        "post_market_price": 503.95,
-        "prev_close": 504.53
+        "post_market_price": null,
+        "prev_close": 504.07
       },
-      "kd_k": 85.26,
-      "kd_d": 68.06
+      "kd_k": 89.38,
+      "kd_d": 75.17
     },
     {
       "symbol": "AMZU",
       "name": "Direxion Daily AMZN Bull 2X Shares",
-      "current_price": 38.59,
-      "change_pct": -0.26,
+      "current_price": 38.405,
+      "change_pct": 0.16,
       "extra_data": {
-        "regular_market_price": 38.59,
+        "regular_market_price": 38.405,
         "pre_market_price": null,
-        "post_market_price": 38.6,
-        "prev_close": 38.69
+        "post_market_price": null,
+        "prev_close": 38.34364
       },
-      "kd_k": 91.01,
-      "kd_d": 81.57
+      "kd_k": 91.11,
+      "kd_d": 84.75
     },
     {
       "symbol": "MSFU",
       "name": "Direxion Daily MSFT Bull 2X Shares",
-      "current_price": 28.83,
-      "change_pct": -1.3,
+      "current_price": 28.615,
+      "change_pct": -0.33,
       "extra_data": {
-        "regular_market_price": 28.83,
+        "regular_market_price": 28.615,
         "pre_market_price": null,
-        "post_market_price": 28.9753,
-        "prev_close": 29.21
+        "post_market_price": null,
+        "prev_close": 28.70902
       },
-      "kd_k": 82.18,
-      "kd_d": 64.48
+      "kd_k": 84.28,
+      "kd_d": 71.08
     },
     {
       "symbol": "FBL",
       "name": "GraniteShares 2x Long META Daily ETF",
-      "current_price": 30.11,
-      "change_pct": -2.27,
+      "current_price": 29.8099,
+      "change_pct": -1.0,
       "extra_data": {
-        "regular_market_price": 30.11,
+        "regular_market_price": 29.8099,
         "pre_market_price": null,
-        "post_market_price": 29.9507,
-        "prev_close": 30.81
+        "post_market_price": null,
+        "prev_close": 30.11
       },
-      "kd_k": 86.63,
-      "kd_d": 85.46
+      "kd_k": 82.92,
+      "kd_d": 84.61
     },
     {
       "symbol": "NFXL",
       "name": "Direxion Daily NFLX Bull 2X Shares",
-      "current_price": 11.3,
-      "change_pct": -3.17,
+      "current_price": 11.1095,
+      "change_pct": -0.7,
       "extra_data": {
-        "regular_market_price": 11.3,
+        "regular_market_price": 11.1095,
         "pre_market_price": null,
-        "post_market_price": 11.2774,
-        "prev_close": 11.67
+        "post_market_price": null,
+        "prev_close": 11.18795
       },
-      "kd_k": 85.47,
-      "kd_d": 77.01
+      "kd_k": 81.76,
+      "kd_d": 78.59
     },
     {
       "symbol": "AVGX",
       "name": "Defiance Daily Target 2X Long AVGO ETF",
-      "current_price": 43.8,
-      "change_pct": 2.62,
+      "current_price": 43.82,
+      "change_pct": 0.05,
       "extra_data": {
-        "regular_market_price": 43.8,
+        "regular_market_price": 43.82,
         "pre_market_price": null,
-        "post_market_price": 44.0,
-        "prev_close": 42.68
+        "post_market_price": null,
+        "prev_close": 43.8
       },
-      "kd_k": 92.73,
-      "kd_d": 88.44
+      "kd_k": 94.89,
+      "kd_d": 90.59
     },
     {
       "symbol": "FNGS",
       "name": "MicroSectors FANG+ Index ETN",
-      "current_price": 77.67,
-      "change_pct": -0.27,
+      "current_price": 77.61,
+      "change_pct": 0.05,
       "extra_data": {
-        "regular_market_price": 77.67,
+        "regular_market_price": 77.61,
         "pre_market_price": null,
         "post_market_price": null,
-        "prev_close": 77.88
+        "prev_close": 77.57
       },
-      "kd_k": 92.26,
-      "kd_d": 83.1
+      "kd_k": 93.37,
+      "kd_d": 86.52
     },
     {
       "symbol": "FNGG",
       "name": "Direxion Daily NYSE FANG+ Bull 2X Shares",
-      "current_price": 184.459,
-      "change_pct": -1.02,
+      "current_price": 183.8895,
+      "change_pct": -0.05,
       "extra_data": {
-        "regular_market_price": 184.459,
+        "regular_market_price": 183.8895,
         "pre_market_price": null,
         "post_market_price": null,
-        "prev_close": 186.357
+        "prev_close": 183.98126
       },
-      "kd_k": 84.27,
-      "kd_d": 68.91
+      "kd_k": 86.25,
+      "kd_d": 74.69
     },
     {
       "symbol": "DELL",
       "name": "Dell Technologies Inc.",
-      "current_price": 357.63,
-      "change_pct": -3.27,
+      "current_price": 362.0324,
+      "change_pct": 1.23,
       "extra_data": {
-        "regular_market_price": 357.63,
+        "regular_market_price": 362.0324,
         "pre_market_price": null,
-        "post_market_price": 357.45,
-        "prev_close": 369.71
+        "post_market_price": null,
+        "prev_close": 357.63
       },
-      "kd_k": 84.38,
-      "kd_d": 77.35
+      "kd_k": 83.78,
+      "kd_d": 79.49
     },
     {
       "symbol": "DLLL",
       "name": "GraniteShares 2x Long DELL Daily ETF",
-      "current_price": 10.96,
-      "change_pct": -6.4,
+      "current_price": 11.22,
+      "change_pct": 2.37,
       "extra_data": {
-        "regular_market_price": 10.96,
+        "regular_market_price": 11.22,
         "pre_market_price": null,
-        "post_market_price": 10.96,
-        "prev_close": 11.71
+        "post_market_price": null,
+        "prev_close": 10.96
       },
-      "kd_k": 81.04,
-      "kd_d": 72.99
+      "kd_k": 80.73,
+      "kd_d": 75.57
     }
   ],
   "oversold_stocks": [
@@ -762,30 +776,30 @@
     {
       "symbol": "CRM",
       "name": "Salesforce, Inc.",
-      "current_price": 156.03,
-      "change_pct": -0.41,
+      "current_price": 156.325,
+      "change_pct": 0.19,
       "extra_data": {
-        "regular_market_price": 156.03,
+        "regular_market_price": 156.325,
         "pre_market_price": null,
-        "post_market_price": 155.95,
-        "prev_close": 156.67
+        "post_market_price": null,
+        "prev_close": 156.03
       },
-      "kd_k": 18.57,
-      "kd_d": 14.56
+      "kd_k": 27.48,
+      "kd_d": 18.87
     },
     {
       "symbol": "CRMG",
       "name": "Leverage Shares 2X Long CRM Daily ETF",
-      "current_price": 3.3509,
-      "change_pct": -0.86,
+      "current_price": 3.365,
+      "change_pct": 0.45,
       "extra_data": {
-        "regular_market_price": 3.3509,
+        "regular_market_price": 3.365,
         "pre_market_price": null,
-        "post_market_price": 3.35,
-        "prev_close": 3.38
+        "post_market_price": null,
+        "prev_close": 3.35
       },
-      "kd_k": 16.51,
-      "kd_d": 13.03
+      "kd_k": 25.22,
+      "kd_d": 17.09
     }
   ],
   "errors": []

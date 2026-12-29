@@ -1,5 +1,21 @@
 [
   {
+    "id": "NVDA_20261229_overbought",
+    "symbol": "NVDA",
+    "name": "NVIDIA Corp.",
+    "market": "US",
+    "type": "overbought",
+    "level": "high",
+    "kd_k": 81.06,
+    "kd_d": 72.9,
+    "current_price": 142.0,
+    "threshold": 80,
+    "message": "⚠️ NVDA (NVIDIA Corp.) is OVERBOUGHT! KD-K: 81.06, KD-D: 72.9 (>= 80)",
+    "timestamp": "2026-12-29T22:39:42.286654",
+    "date": "2026-12-29",
+    "acknowledged": false
+  },
+  {
     "id": "00635U.TW_20261229_oversold",
     "symbol": "00635U.TW",
     "name": "期元大S&P黃金",
@@ -1581,22 +1597,6 @@
     "message": "⚠️ DLLL (GraniteShares 2x Long DELL Daily ETF) is OVERBOUGHT! KD-K: 83.22, KD-D: 68.96 (>= 80)",
     "timestamp": "2026-12-28T03:27:29.951885",
     "date": "2026-12-28",
-    "acknowledged": false
-  },
-  {
-    "id": "00640L.TW_20261227_overbought",
-    "symbol": "00640L.TW",
-    "name": "富邦日本正2",
-    "market": "TW",
-    "type": "overbought",
-    "level": "high",
-    "kd_k": 80.21,
-    "kd_d": 66.33,
-    "current_price": 97.55,
-    "threshold": 80,
-    "message": "⚠️ 00640L.TW (富邦日本正2) is OVERBOUGHT! KD-K: 80.21, KD-D: 66.33 (>= 80)",
-    "timestamp": "2026-12-27T00:01:56.085939",
-    "date": "2026-12-27",
     "acknowledged": false
   }
 ]
