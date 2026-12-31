@@ -1,5 +1,21 @@
 [
   {
+    "id": "RKLB_20261231_oversold",
+    "symbol": "RKLB",
+    "name": "Rocket Lab USA, Inc.",
+    "market": "US",
+    "type": "oversold",
+    "level": "low",
+    "kd_k": 18.2,
+    "kd_d": 32.17,
+    "current_price": 51.88,
+    "threshold": 20,
+    "message": "✅ RKLB (Rocket Lab USA, Inc.) is OVERSOLD! KD-K: 18.2, KD-D: 32.17 (<= 20)",
+    "timestamp": "2026-12-31T23:59:52.019332",
+    "date": "2026-12-31",
+    "acknowledged": false
+  },
+  {
     "id": "00918.TW_20261231_overbought",
     "symbol": "00918.TW",
     "name": "大華優利高填息30",
@@ -1580,22 +1596,6 @@
     "threshold": 80,
     "message": "⚠️ FBL (GraniteShares 2x Long META Daily ETF) is OVERBOUGHT! KD-K: 81.46, KD-D: 84.13 (>= 80)",
     "timestamp": "2026-12-30T05:45:34.618594",
-    "date": "2026-12-30",
-    "acknowledged": false
-  },
-  {
-    "id": "MULL_20261230_oversold",
-    "symbol": "MULL",
-    "name": "GraniteShares 2x Long MU Daily ETF",
-    "market": "US",
-    "type": "oversold",
-    "level": "low",
-    "kd_k": 19.48,
-    "kd_d": 36.03,
-    "current_price": 8.49,
-    "threshold": 20,
-    "message": "✅ MULL (GraniteShares 2x Long MU Daily ETF) is OVERSOLD! KD-K: 19.48, KD-D: 36.03 (<= 20)",
-    "timestamp": "2026-12-30T05:45:34.618643",
     "date": "2026-12-30",
     "acknowledged": false
   }
