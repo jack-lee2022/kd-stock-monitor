@@ -1,5 +1,21 @@
 [
   {
+    "id": "00918.TW_20261231_overbought",
+    "symbol": "00918.TW",
+    "name": "大華優利高填息30",
+    "market": "TW",
+    "type": "overbought",
+    "level": "high",
+    "kd_k": 81.82,
+    "kd_d": 71.68,
+    "current_price": 28.18,
+    "threshold": 80,
+    "message": "⚠️ 00918.TW (大華優利高填息30) is OVERBOUGHT! KD-K: 81.82, KD-D: 71.68 (>= 80)",
+    "timestamp": "2026-12-31T15:42:27.807413",
+    "date": "2026-12-31",
+    "acknowledged": false
+  },
+  {
     "id": "QQQ_20261231_overbought",
     "symbol": "QQQ",
     "name": "Invesco QQQ Trust",
@@ -1580,22 +1596,6 @@
     "threshold": 20,
     "message": "✅ MULL (GraniteShares 2x Long MU Daily ETF) is OVERSOLD! KD-K: 19.48, KD-D: 36.03 (<= 20)",
     "timestamp": "2026-12-30T05:45:34.618643",
-    "date": "2026-12-30",
-    "acknowledged": false
-  },
-  {
-    "id": "AVGX_20261230_overbought",
-    "symbol": "AVGX",
-    "name": "Defiance Daily Target 2X Long AVGO ETF",
-    "market": "US",
-    "type": "overbought",
-    "level": "high",
-    "kd_k": 90.26,
-    "kd_d": 89.04,
-    "current_price": 42.53,
-    "threshold": 80,
-    "message": "⚠️ AVGX (Defiance Daily Target 2X Long AVGO ETF) is OVERBOUGHT! KD-K: 90.26, KD-D: 89.04 (>= 80)",
-    "timestamp": "2026-12-30T05:45:34.618700",
     "date": "2026-12-30",
     "acknowledged": false
   }
